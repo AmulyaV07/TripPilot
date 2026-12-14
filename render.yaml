@@ -1,0 +1,27 @@
+# Runs the TripPilot API on Render's free plan, without Ollama or a database.
+# Trips are kept in memory and the rule-based planner is used.
+services:
+  - type: web
+    name: trippilot-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm run start --workspace @trippilot/backend
+    healthCheckPath: /api/guides
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DEMO_MODE
+        value: "0"
+      - key: LLM_PROVIDER
+        value: ollama
+      - key: OLLAMA_TIMEOUT_MS
+        value: "2000"
+      - key: HOST
+        value: 0.0.0.0
+      - key: WEB_ORIGIN
+        value: https://trip-pilot-av7.vercel.app
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: API_RATE_LIMIT_MAX
+        value: "1000"
