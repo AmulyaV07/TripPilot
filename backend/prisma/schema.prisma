@@ -1,0 +1,265 @@
+// Prisma schema for stored runs, their stage records, and the E5 library.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Run {
+  id          String        @id
+  ownerId     String?
+  request     Json
+  status      String
+  createdAt   DateTime      @default(now())
+  finishedAt  DateTime?
+  totalTokens Int           @default(0)
+  result      Json?
+  failure     Json?
+  stages      StageRecord[]
+
+  @@index([status])
+  @@index([ownerId])
+}
+
+// E5: a traveller's library. Owner ids come from the visitor cookie.
+model SavedPlace {
+  id      String @id
+  ownerId String
+  placeId String
+  name    String
+  lat     Float
+  lng     Float
+  type    String
+  note      String?
+  image     String?
+  sourceUrl String?
+  savedAt DateTime @default(now())
+
+  @@unique([ownerId, placeId])
+  @@index([ownerId, savedAt])
+}
+
+model Collection {
+  id          String           @id
+  ownerId     String
+  name        String
+  description String           @default("")
+  shareToken  String?          @unique
+  createdAt   DateTime         @default(now())
+  updatedAt   DateTime         @updatedAt
+  items       CollectionItem[]
+
+  @@index([ownerId, updatedAt])
+}
+
+model CollectionItem {
+  id           String     @id
+  collectionId String
+  placeId      String
+  position     Int
+  name         String
+  lat          Float
+  lng          Float
+  type         String
+  note         String?
+  collection   Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+
+  @@unique([collectionId, placeId])
+  @@index([collectionId, position])
+}
+
+// Seeded guides have no owner; user-written guides are owner-scoped.
+model Guide {
+  id          String       @id
+  ownerId     String?
+  slug        String       @unique
+  title       String
+  destination Json
+  summary     String
+  image       String?
+  body        String       @default("")
+  status      String       @default("draft")
+  seeded      Boolean      @default(false)
+  publishedAt DateTime?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  places      GuidePlace[]
+
+  @@index([status, updatedAt])
+  @@index([ownerId])
+}
+
+model GuidePlace {
+  id      String  @id
+  guideId String
+  position Int
+  name    String
+  lat     Float
+  lng     Float
+  note    String  @default("")
+  guide   Guide   @relation(fields: [guideId], references: [id], onDelete: Cascade)
+
+  @@index([guideId, position])
+}
+
+model StageRecord {
+  id         Int      @id @default(autoincrement())
+  runId      String
+  seq        Int
+  stage      String
+  status     String
+  durationMs Int
+  input      Json?
+  output     Json?
+  errors     Json?
+  createdAt  DateTime @default(now())
+  run        Run      @relation(fields: [runId], references: [id], onDelete: Cascade)
+
+  @@unique([runId, seq])
+  @@index([runId])
+}
+
+// E6: watch agents and the updates their scheduled checks produce.
+model Watch {
+  id              String       @id
+  ownerId         String
+  kind            String
+  label           String
+  tripId          String?
+  schedule        String
+  intervalMinutes Int?
+  status          String       @default("active")
+  target          Json
+  baseline        Json?
+  cursor          Json?
+  lastSlot        String?
+  checkClaimedAt  DateTime?
+  lastCheckedAt   DateTime?
+  lastError       String?
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+  updates         Update[]
+  checks          WatchCheck[]
+
+  @@index([ownerId, status])
+  @@index([status, lastCheckedAt])
+}
+
+model WatchCheck {
+  id        String   @id
+  watchId   String
+  checkedAt DateTime
+  details   Json
+  watch     Watch    @relation(fields: [watchId], references: [id], onDelete: Cascade)
+
+  @@index([watchId, checkedAt])
+}
+
+model Update {
+  id        String   @id
+  ownerId   String
+  watchId   String
+  kind      String
+  tripId    String?
+  title     String
+  body      String
+  data      Json?
+  read      Boolean  @default(false)
+  dedupeKey String   @unique
+  createdAt DateTime @default(now())
+  watch     Watch    @relation(fields: [watchId], references: [id], onDelete: Cascade)
+
+  @@index([ownerId, createdAt])
+  @@index([ownerId, read])
+}
+
+// E7: share links and email invites. A revoked link stops resolving.
+model TripShare {
+  id        String    @id
+  tripId    String
+  ownerId   String
+  token     String    @unique
+  createdAt DateTime  @default(now())
+  revokedAt DateTime?
+
+  @@index([tripId])
+  @@index([ownerId])
+}
+
+model TripInvite {
+  id         String    @id
+  tripId     String
+  ownerId    String
+  email      String
+  role       String    @default("viewer")
+  status     String    @default("pending")
+  token      String    @unique
+  acceptedBy String?
+  acceptedAt DateTime?
+  createdAt  DateTime  @default(now())
+
+  @@index([tripId])
+  @@index([email])
+  @@index([acceptedBy])
+}
+
+// E7: booking records the traveller keeps. TripPilot never books anything.
+model Booking {
+  id               String   @id
+  ownerId          String
+  tripId           String
+  type             String
+  title            String
+  date             DateTime
+  cost             Float
+  currency         String
+  status           String
+  confirmationCode String?
+  source           String   @default("manual")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([ownerId, tripId])
+  @@index([tripId, date])
+}
+
+// E7: uploaded trip files. Bytes live on disk, metadata lives here.
+model TripMedia {
+  id        String   @id
+  ownerId   String
+  tripId    String
+  name      String
+  type      String
+  size      Int
+  path      String
+  createdAt DateTime @default(now())
+
+  @@index([tripId, createdAt])
+  @@index([ownerId])
+}
+
+// E8: the settings and preferences a visitor keeps in the app.
+model VisitorSettings {
+  visitorId     String   @id
+  profile       Json?
+  preferences   Json?
+  assistant     Json?
+  notifications Json?
+  remembered    Json?
+  updatedAt     DateTime @updatedAt
+}
+
+model TripPreference {
+  id        String   @id
+  visitorId String
+  tripId    String
+  data      Json
+  updatedAt DateTime @updatedAt
+
+  @@unique([visitorId, tripId])
+  @@index([visitorId])
+}

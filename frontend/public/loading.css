@@ -1,0 +1,90 @@
+/* Styles TripPilot's startup and route loading states before React loads. */
+.trip-loader {
+  --loader-accent: #b85530;
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  box-sizing: border-box;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  padding: 24px;
+  background: var(--background, #fff);
+  color: var(--foreground, #111113);
+  font-family: var(--font-body-family, system-ui, sans-serif);
+  text-align: center;
+}
+
+.trip-loader--startup {
+  position: fixed;
+  inset: 0;
+}
+
+.trip-loader--inset {
+  min-height: min(440px, 60svh);
+  background: transparent;
+}
+
+.trip-loader__mark {
+  position: relative;
+  display: grid;
+  width: 84px;
+  height: 84px;
+  place-items: center;
+  color: var(--loader-accent);
+}
+
+.trip-loader__mark::before {
+  width: 42px;
+  height: 42px;
+  background: url("/icon.svg") center / contain no-repeat;
+  content: "";
+}
+
+.trip-loader__orbit {
+  position: absolute;
+  inset: 0;
+  border: 1px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 22%, transparent);
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: trip-loader-orbit 1.8s linear infinite;
+}
+
+.trip-loader__name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.trip-loader__message {
+  margin: 0;
+  color: var(--muted, #68686f);
+  font-size: 0.875rem;
+}
+
+@keyframes trip-loader-orbit {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+:root.dark .trip-loader,
+.theme-dark .trip-loader {
+  --loader-accent: #e2a285;
+}
+
+@media (prefers-color-scheme: dark) {
+  .trip-loader--startup {
+    --loader-accent: #e2a285;
+    --background: #0d0d0e;
+    --foreground: #f5f5f6;
+    --muted: #aaaab2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trip-loader__orbit {
+    animation: none;
+  }
+}

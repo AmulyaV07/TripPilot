@@ -1,0 +1,178 @@
+/* Styles a compact month grid with distinct itinerary and booking events. */
+.trip-calendar-page {
+  display: grid;
+  width: min(var(--max-width-xl), 100%);
+  gap: var(--space-5);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-5) var(--space-7);
+  color: var(--foreground);
+}
+.trip-calendar-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.trip-calendar-header > div:first-child > a {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  color: var(--muted);
+  font-size: var(--text-caption-1-size);
+  text-decoration: none;
+}
+.trip-calendar-header h1 {
+  margin: var(--space-1) 0;
+  font-family: var(--font-display-family);
+  font-size: var(--text-display-3-size);
+  letter-spacing: -0.04em;
+}
+.trip-calendar-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-body-4-size);
+}
+.trip-calendar-board {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-icon-2xl);
+  background: var(--surface);
+}
+.trip-calendar-board > header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-4) var(--space-4);
+  color: var(--focus-ring);
+}
+.trip-calendar-board > header h2 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 15px;
+}
+.trip-calendar-board > header > span {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: var(--text-caption-1-size);
+}
+.trip-calendar-weekdays,
+.trip-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.trip-calendar-weekdays span {
+  padding: var(--space-3) var(--space-3);
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+  text-transform: uppercase;
+}
+.trip-calendar-cell {
+  display: grid;
+  min-height: 100px;
+  align-content: start;
+  gap: var(--space-1);
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  padding: var(--space-2);
+}
+.trip-calendar-cell:nth-child(7n) {
+  border-right: 0;
+}
+.trip-calendar-cell.is-outside {
+  opacity: 0.42;
+}
+.trip-calendar-cell time {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-avatar);
+  color: var(--muted-foreground);
+  font-size: var(--text-caption-2-size);
+}
+.trip-calendar-cell.has-events time {
+  color: var(--foreground);
+  background: var(--secondary);
+}
+.trip-calendar-cell > span {
+  overflow: hidden;
+  border-radius: var(--radius-field);
+  padding: var(--space-1) var(--space-1);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--focus-ring) 20%, var(--surface-raised));
+  font-size: var(--text-micro-size);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.trip-calendar-cell > span.is-booking {
+  background: color-mix(in srgb, var(--success) 22%, var(--surface-raised));
+}
+.trip-calendar-cell > small {
+  color: var(--muted);
+  font-size: var(--text-micro-size);
+}
+.trip-calendar-board > footer {
+  display: flex;
+  gap: var(--space-5);
+  border-top: 1px solid var(--border);
+  padding: var(--space-3) var(--space-4);
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+}
+.trip-calendar-board > footer span {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.trip-calendar-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-avatar);
+  background: var(--focus-ring);
+}
+.trip-calendar-dot.is-booking {
+  background: var(--success);
+}
+.trip-calendar-state {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-icon-xl);
+  padding: var(--space-5);
+  color: var(--muted);
+  background: var(--surface);
+}
+.trip-calendar-state h1,
+.trip-calendar-state h2,
+.trip-calendar-state p {
+  margin: 0;
+}
+.trip-calendar-skeleton {
+  height: 600px;
+  border-radius: var(--radius-icon-2xl);
+}
+@media (max-width: 700px) {
+  .trip-calendar-page {
+    padding: var(--space-4) var(--space-3) var(--space-6);
+  }
+  .trip-calendar-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .trip-calendar-cell {
+    min-height: 76px;
+    padding: var(--space-1);
+  }
+  .trip-calendar-cell > span {
+    max-width: 100%;
+    font-size: var(--text-micro-size);
+  }
+  .trip-calendar-weekdays span {
+    padding: var(--space-2) var(--space-1);
+    text-align: center;
+  }
+}

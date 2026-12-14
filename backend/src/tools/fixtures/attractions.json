@@ -1,0 +1,240 @@
+[
+  {
+    "city": "Goa",
+    "places": [
+      {
+        "id": "attr-goa-fort-aguada",
+        "name": "Fort Aguada",
+        "lat": 15.4926,
+        "lng": 73.7734,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-goa-basilica",
+        "name": "Basilica of Bom Jesus",
+        "lat": 15.5009,
+        "lng": 73.9116,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-goa-dudhsagar",
+        "name": "Dudhsagar Falls",
+        "lat": 15.3144,
+        "lng": 74.3143,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "medium"
+      },
+      {
+        "id": "attr-goa-colva",
+        "name": "Colva beach",
+        "lat": 15.2797,
+        "lng": 73.9211,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "city": "Bengaluru",
+    "places": [
+      {
+        "id": "attr-blr-lalbagh",
+        "name": "Lalbagh Botanical Garden",
+        "lat": 12.9507,
+        "lng": 77.5848,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-blr-palace",
+        "name": "Bangalore Palace",
+        "lat": 12.9987,
+        "lng": 77.5921,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "city": "Mumbai",
+    "places": [
+      {
+        "id": "attr-mum-gateway",
+        "name": "Gateway of India",
+        "lat": 18.922,
+        "lng": 72.8347,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-mum-marine-drive",
+        "name": "Marine Drive",
+        "lat": 18.9435,
+        "lng": 72.8235,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-mum-elephanta",
+        "name": "Elephanta Caves",
+        "lat": 18.9633,
+        "lng": 72.9314,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "city": "New Delhi",
+    "places": [
+      {
+        "id": "attr-del-red-fort",
+        "name": "Red Fort",
+        "lat": 28.6562,
+        "lng": 77.241,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-del-india-gate",
+        "name": "India Gate",
+        "lat": 28.6129,
+        "lng": 77.2295,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-del-qutub",
+        "name": "Qutub Minar",
+        "lat": 28.5245,
+        "lng": 77.1855,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "city": "Jaipur",
+    "places": [
+      {
+        "id": "attr-jpr-hawa-mahal",
+        "name": "Hawa Mahal",
+        "lat": 26.9239,
+        "lng": 75.8267,
+        "type": "attraction",
+        "source": "Curated catalogue · Rajasthan Tourism",
+        "sourceUrl": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-jpr-amber-fort",
+        "name": "Amber Fort",
+        "lat": 26.9855,
+        "lng": 75.8513,
+        "type": "attraction",
+        "source": "Curated catalogue · Rajasthan Tourism",
+        "sourceUrl": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-jpr-city-palace",
+        "name": "City Palace",
+        "lat": 26.9255,
+        "lng": 75.8236,
+        "type": "attraction",
+        "source": "Curated catalogue · Rajasthan Tourism",
+        "sourceUrl": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-jpr-jantar-mantar",
+        "name": "Jantar Mantar",
+        "lat": 26.9247,
+        "lng": 75.8245,
+        "type": "attraction",
+        "source": "Curated catalogue · Rajasthan Tourism",
+        "sourceUrl": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-jpr-albert-hall",
+        "name": "Albert Hall Museum",
+        "lat": 26.9117,
+        "lng": 75.8195,
+        "type": "attraction",
+        "source": "Curated catalogue · Rajasthan Tourism",
+        "sourceUrl": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "city": "Kochi",
+    "places": [
+      {
+        "id": "attr-koc-fort-kochi",
+        "name": "Fort Kochi",
+        "lat": 9.9667,
+        "lng": 76.2422,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-koc-mattancherry",
+        "name": "Mattancherry Palace",
+        "lat": 9.9583,
+        "lng": 76.2611,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-koc-chinese-nets",
+        "name": "Chinese Fishing Nets",
+        "lat": 9.9697,
+        "lng": 76.2389,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "city": "Udaipur",
+    "places": [
+      {
+        "id": "attr-udr-city-palace",
+        "name": "City Palace",
+        "lat": 24.5764,
+        "lng": 73.6835,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "high"
+      },
+      {
+        "id": "attr-udr-sajjangarh",
+        "name": "Sajjangarh monsoon palace",
+        "lat": 24.5933,
+        "lng": 73.6394,
+        "type": "attraction",
+        "source": "fixtures",
+        "confidence": "medium"
+      }
+    ]
+  }
+]

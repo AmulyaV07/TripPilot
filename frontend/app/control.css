@@ -1,0 +1,150 @@
+/* Agent Control Center and capability grid. */
+.control-page {
+  padding: 24px clamp(16px, 4vw, 48px) 64px;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+.control-page h1 {
+  font-size: 28px;
+}
+.control-page h3 {
+  margin: 18px 0 8px;
+  font-weight: 600;
+}
+.control-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+.control-tabs button {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgb(127 127 127 / 40%);
+  cursor: pointer;
+}
+.control-tabs button[aria-pressed="true"] {
+  background: rgb(127 127 127 / 30%);
+}
+.control-run {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.control-run select {
+  min-width: 0;
+  max-width: 100%;
+  padding: 6px;
+  border-radius: 8px;
+  background: var(--background, #111);
+  color: inherit;
+  border: 1px solid rgb(127 127 127 / 40%);
+}
+.control-trace {
+  display: grid;
+  gap: 10px;
+}
+.control-trace li {
+  border: 1px solid rgb(127 127 127 / 30%);
+  border-left: 4px solid #2fa86b;
+  border-radius: 10px;
+  padding: 12px 14px;
+  min-width: 0;
+}
+.control-trace li.is-degraded {
+  border-left-color: #d99a2b;
+}
+.control-trace li.is-failed {
+  border-left-color: #d9534f;
+}
+.control-trace header {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.control-badge {
+  font-size: 12px;
+  text-transform: uppercase;
+}
+.control-page pre {
+  max-height: 260px;
+  overflow: auto;
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.control-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.control-table th,
+.control-table td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid rgb(127 127 127 / 25%);
+  vertical-align: top;
+}
+.control-table tr.is-chosen {
+  font-weight: 600;
+}
+.capability-section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.capability-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+}
+.capability-card {
+  display: grid;
+  gap: 4px;
+  height: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid rgb(127 127 127 / 30%);
+}
+.capability-card:hover {
+  border-color: rgb(127 127 127 / 70%);
+}
+.capability-card span,
+.capability-card small {
+  opacity: 0.7;
+  font-size: 13px;
+}
+
+/* Keep wide child rails from stretching the dashboard on small screens. */
+.home-dashboard,
+.home-dashboard > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.library-thumb {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.library-thumb.is-large {
+  width: 140px;
+  height: 100px;
+}
+.library-hero {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.library-thumb + div,
+a:has(.library-thumb) + div {
+  flex: 1;
+  min-width: 0;
+}

@@ -1,0 +1,276 @@
+/* Styles the trip media grid, upload control, and file viewer dialog. */
+.trip-media-page {
+  display: grid;
+  gap: var(--space-4);
+  width: min(var(--max-width-lg), 100%);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-5) var(--space-7);
+  color: var(--foreground);
+}
+.trip-media-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.trip-media-header > div:first-child > a {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  color: var(--muted);
+  font-size: var(--text-caption-1-size);
+  text-decoration: none;
+}
+.trip-media-header h1 {
+  margin: var(--space-1) 0;
+  font-family: var(--font-display-family);
+  font-size: var(--text-display-3-size);
+  letter-spacing: -0.04em;
+}
+.trip-media-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-body-4-size);
+}
+.trip-media-upload {
+  position: relative;
+  min-height: 39px;
+  overflow: hidden;
+  font-size: var(--text-caption-1-size);
+  text-decoration: none;
+}
+.trip-media-upload input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.trip-media-help {
+  margin: calc(var(--space-2) * -1) 0 0;
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+}
+.trip-media-error {
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-field);
+  padding: var(--space-3) var(--space-3);
+  color: var(--danger);
+  font-size: var(--text-caption-1-size);
+}
+.trip-media-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+.trip-media-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  background: var(--surface);
+}
+.trip-media-preview {
+  display: grid;
+  width: 100%;
+  height: 190px;
+  place-items: center;
+  overflow: hidden;
+  border: 0;
+  background: var(--surface-raised);
+  color: var(--muted);
+}
+.trip-media-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.trip-media-card-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-1) var(--space-2);
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+}
+.trip-media-card-footer > button:first-child {
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--foreground);
+  font-size: var(--text-caption-2-size);
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.trip-media-card-footer > span {
+  color: var(--muted);
+  font-size: var(--text-micro-size);
+}
+.trip-media-delete {
+  display: grid;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius-avatar);
+  background: transparent;
+  color: var(--muted);
+}
+.trip-media-delete:hover {
+  background: var(--secondary);
+  color: var(--danger);
+}
+.trip-media-state {
+  display: grid;
+  min-height: 280px;
+  justify-items: center;
+  align-content: center;
+  gap: var(--space-2);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-icon-xl);
+  padding: var(--space-6);
+  color: var(--muted);
+  text-align: center;
+}
+.trip-media-state h1,
+.trip-media-state h2 {
+  margin: 0;
+  color: var(--foreground);
+  font-family: var(--font-display-family);
+  font-size: 18px;
+}
+.trip-media-state p {
+  max-width: 400px;
+  margin: 0;
+  font-size: var(--text-body-4-size);
+  line-height: 1.5;
+}
+.trip-media-state .ui-button {
+  margin-top: var(--space-1);
+}
+.trip-media-skeleton {
+  height: 240px;
+  border-radius: var(--radius-panel);
+}
+.trip-media-viewer-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--space-5);
+  background: var(--overlay);
+}
+.trip-media-viewer {
+  display: grid;
+  width: min(900px, 100%);
+  max-height: min(90vh, 900px);
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-modal);
+  background: var(--surface);
+  box-shadow: var(--shadow-elevation-4);
+}
+.trip-media-viewer > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+}
+.trip-media-viewer > header > div {
+  display: grid;
+  min-width: 0;
+  gap: var(--space-1);
+}
+.trip-media-viewer > header strong {
+  overflow: hidden;
+  font-size: var(--text-body-4-size);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.trip-media-viewer > header span {
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+}
+.trip-media-viewer > header button {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius-avatar);
+  background: transparent;
+  color: var(--muted);
+}
+.trip-media-viewer-image {
+  max-width: 100%;
+  max-height: 65vh;
+  margin-inline: auto;
+  object-fit: contain;
+}
+.trip-media-viewer > iframe {
+  width: min(850px, 90vw);
+  height: min(75vh, 720px);
+  border: 0;
+}
+.trip-media-file-info {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: var(--space-2);
+  padding: var(--space-7) var(--space-5);
+  color: var(--muted);
+  text-align: center;
+}
+.trip-media-file-info p {
+  margin: 0;
+  color: var(--foreground);
+  font-size: var(--text-body-3-size);
+}
+.trip-media-file-info span {
+  font-size: var(--text-caption-2-size);
+}
+@media (max-width: 920px) {
+  .trip-media-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .trip-media-page {
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-3) var(--space-6);
+  }
+  .trip-media-header {
+    align-items: flex-start;
+  }
+  .trip-media-header h1 {
+    font-size: 30px;
+  }
+  .trip-media-header p {
+    max-width: 270px;
+    font-size: var(--text-caption-1-size);
+  }
+  .trip-media-header > .trip-media-upload {
+    min-height: 34px;
+    padding: 0 var(--space-2);
+    font-size: var(--text-caption-2-size);
+    white-space: nowrap;
+  }
+  .trip-media-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2);
+  }
+  .trip-media-preview {
+    height: 140px;
+  }
+  .trip-media-card-footer {
+    padding: var(--space-2);
+  }
+}

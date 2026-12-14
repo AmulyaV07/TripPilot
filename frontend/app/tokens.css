@@ -1,0 +1,334 @@
+/* Defines the shared light and dark TripPilot design tokens. */
+:root {
+  color-scheme: light;
+
+  /* Color tokens */
+  --background: #ffffff;
+  --foreground: #111113;
+  --surface: #ffffff;
+  --surface-raised: #f5f5f6;
+  --border: rgb(17 17 19 / 12%);
+  --input: rgb(17 17 19 / 18%);
+  --muted: #68686f;
+  --muted-foreground: #52525a;
+  --primary: #111113;
+  --primary-foreground: #ffffff;
+  --secondary: #ededf0;
+  --secondary-foreground: #17171a;
+  --outline: rgb(17 17 19 / 20%);
+  --focus-ring: #315fcb;
+  --overlay: rgb(8 8 10 / 56%);
+  --danger: #b42318;
+  --success: #16794b;
+  --card-blue: #183e70;
+  --card-orange: #a3492d;
+  --card-green: #28513d;
+  --card-tone-foreground: #ffffff;
+  --card-blue-pastel: #d6e3ff;
+  --card-orange-pastel: #ffe0cc;
+  --card-green-pastel: #d9efcc;
+  --landing-nav-surface: rgb(255 255 255 / 86%);
+  --landing-hero-shade: rgb(8 10 15 / 20%);
+  --landing-frosted-surface: rgb(255 255 255 / 18%);
+  --landing-frosted-border: rgb(255 255 255 / 26%);
+  --landing-hero-shade-soft: rgb(8 10 15 / 12%);
+  --landing-hero-shade-strong: rgb(8 10 15 / 45%);
+  --landing-shadow-text: rgb(0 0 0 / 18%);
+  --landing-shadow-card: rgb(0 0 0 / 10%);
+  --landing-blue-line: rgb(24 62 112 / 22%);
+  --landing-blue-line-soft: rgb(24 62 112 / 6%);
+  --landing-blue-line-softer: rgb(24 62 112 / 4%);
+  --landing-black-faint: rgb(0 0 0 / 15%);
+  --landing-black-mid: rgb(0 0 0 / 20%);
+  --landing-black-strong: rgb(0 0 0 / 62%);
+  --landing-white-border: rgb(255 255 255 / 42%);
+  --landing-white-border-strong: rgb(255 255 255 / 55%);
+  --landing-closing-shade: rgb(8 10 15 / 54%);
+  --landing-closing-shade-soft: rgb(8 10 15 / 13%);
+  --landing-closing-shade-bottom: rgb(8 10 15 / 28%);
+  --landing-cursor-color: #ffffff;
+  --landing-cursor-outline: #111113;
+  --web-preview-map: #d6e3dc;
+  --web-preview-map-road: rgb(255 255 255 / 75%);
+  --web-preview-map-grid: rgb(77 106 89 / 10%);
+  --web-preview-map-label: rgb(50 78 91 / 62%);
+  --web-preview-map-pin: #d47b45;
+  --print-background: #ffffff;
+  --print-foreground: #111113;
+
+  /* Spacing scale: 4, 8, 12, 16, 24, 32, 48, 64 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Typography scale.
+     Headline ramp = 6 sizes (display-1/2/3, heading-1/2/3), each with a fixed
+     weight, line-height and tracking. Large headings use the anti-touch recipe
+     (letter-spacing -0.015em, word-spacing 0.08em, line-height 1.05) so letters
+     and words never touch. Reading sizes (body-1..4, caption-1/2, micro) are a
+     separate, token-driven ramp and are not part of the 6 headline steps. */
+  --font-body-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display-family:
+    var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
+
+  /* Display sizes (largest, for hero) — 6-step headline ramp */
+  --text-display-1-size: clamp(44px, 7vw, 80px);
+  --text-display-1-weight: 650;
+  --text-display-1-line: 1.05;
+  --text-display-1-track: -0.015em;
+  --text-display-1-word: 0.08em;
+
+  --text-display-2-size: clamp(32px, 5vw, 52px);
+  --text-display-2-weight: 650;
+  --text-display-2-line: 1.05;
+  --text-display-2-track: -0.015em;
+  --text-display-2-word: 0.06em;
+
+  --text-display-3-size: clamp(28px, 4.5vw, 42px);
+  --text-display-3-weight: 650;
+  --text-display-3-line: 1.1;
+  --text-display-3-track: -0.015em;
+  --text-display-3-word: 0.04em;
+
+  /* Heading sizes */
+  --text-heading-1-size: clamp(26px, 3.6vw, 36px);
+  --text-heading-1-weight: 650;
+  --text-heading-1-line: 1.1;
+  --text-heading-1-track: -0.015em;
+  --text-heading-1-word: 0.02em;
+
+  --text-heading-2-size: clamp(22px, 3vw, 28px);
+  --text-heading-2-weight: 640;
+  --text-heading-2-line: 1.2;
+  --text-heading-2-track: -0.01em;
+  --text-heading-2-word: 0.01em;
+
+  --text-heading-3-size: clamp(18px, 2.5vw, 22px);
+  --text-heading-3-weight: 620;
+  --text-heading-3-line: 1.3;
+  --text-heading-3-track: -0.01em;
+
+  --text-heading-4-size: 16px;
+  --text-heading-4-weight: 650;
+  --text-heading-4-line: 1.4;
+  --text-heading-4-track: 0;
+
+  --text-heading-5-size: 14px;
+  --text-heading-5-weight: 650;
+  --text-heading-5-line: 1.4;
+  --text-heading-5-track: 0;
+
+  /* Body sizes */
+  --text-body-1-size: 16px;
+  --text-body-1-weight: 400;
+  --text-body-1-line: 1.75;
+  --text-body-1-track: 0;
+
+  --text-body-2-size: 14px;
+  --text-body-2-weight: 400;
+  --text-body-2-line: 1.6;
+  --text-body-2-track: 0;
+
+  --text-body-3-size: 13px;
+  --text-body-3-weight: 400;
+  --text-body-3-line: 1.5;
+  --text-body-3-track: 0;
+
+  --text-body-4-size: 12px;
+  --text-body-4-weight: 400;
+  --text-body-4-line: 1.5;
+  --text-body-4-track: 0;
+
+  /* Caption sizes */
+  --text-caption-1-size: 11px;
+  --text-caption-1-weight: 500;
+  --text-caption-1-line: 1.5;
+  --text-caption-1-track: 0;
+
+  --text-caption-2-size: 10px;
+  --text-caption-2-weight: 500;
+  --text-caption-2-line: 1.4;
+  --text-caption-2-track: 0;
+
+  /* Micro sizes */
+  --text-micro-size: 9px;
+  --text-micro-weight: 500;
+  --text-micro-line: 1.3;
+  --text-micro-track: 0;
+
+  /* Radius tokens */
+  --radius-card: 24px;
+  --radius-modal: 20px;
+  --radius-panel: 16px;
+  --radius-field: 14px;
+  --radius-chip: 9999px;
+  --radius-control: 9999px;
+  --radius-marker: 12px;
+  --radius-avatar: 50%;
+  --radius-tooltip: 9px;
+  --radius-icon-sm: 8px;
+  --radius-icon-md: 10px;
+  --radius-icon-lg: 13px;
+  --radius-icon-xl: 16px;
+  --radius-icon-2xl: 19px;
+
+  /* Shadow tokens */
+  --shadow-elevation-1: 0 2px 8px var(--landing-shadow-card);
+  --shadow-elevation-2: 0 8px 24px var(--overlay);
+  --shadow-elevation-3: 0 16px 48px var(--overlay);
+  --shadow-elevation-4: 0 24px 80px var(--overlay);
+  --shadow-focus: 0 0 0 2px var(--focus-ring);
+
+  /* Icon tokens */
+  --icon-size-sm: 16px;
+  --icon-size-md: 20px;
+  --icon-size-lg: 24px;
+  --icon-stroke-width: 2;
+
+  /* Layout tokens */
+  --max-width-sm: 720px;
+  --max-width-md: 960px;
+  --max-width-lg: 1120px;
+  --max-width-xl: 1280px;
+  --max-width-2xl: 1440px;
+  --gutter-sm: 16px;
+  --gutter-md: 24px;
+  --gutter-lg: 32px;
+  --gutter-xl: 48px;
+  --header-height-desktop: 70px;
+  --header-height-mobile: 110px;
+  --sidebar-width-collapsed: 56px;
+  --sidebar-width-expanded: 232px;
+  --mobile-bar-height: 64px;
+
+  /* Z-index scale */
+  --z-dropdown: 50;
+  --z-modal: 60;
+  --z-popover: 70;
+  --z-tooltip: 80;
+  --z-toast: 90;
+  --z-fixed: 100;
+
+  /* Transition tokens */
+  --transition-fast: 120ms ease;
+  --transition-base: 160ms ease;
+  --transition-slow: 220ms ease;
+}
+
+:root.dark,
+.theme-dark {
+  color-scheme: dark;
+  --background: #0b0b0c;
+  --foreground: #f5f5f6;
+  --surface: #151517;
+  --surface-raised: #1c1c1f;
+  --border: rgb(255 255 255 / 8%);
+  --input: rgb(255 255 255 / 16%);
+  --muted: #a1a1aa;
+  --muted-foreground: #c1c1c7;
+  --primary: #f5f5f6;
+  --primary-foreground: #111113;
+  --secondary: #29292d;
+  --secondary-foreground: #f5f5f6;
+  --outline: rgb(255 255 255 / 20%);
+  --focus-ring: #8fb1ff;
+  --overlay: rgb(0 0 0 / 72%);
+  --danger: #ff8278;
+  --success: #72d5a6;
+  --card-blue: #183e70;
+  --card-orange: #a3492d;
+  --card-green: #28513d;
+  --card-tone-foreground: #ffffff;
+  --card-blue-pastel: #d6e3ff;
+  --card-orange-pastel: #ffe0cc;
+  --card-green-pastel: #d9efcc;
+  --landing-nav-surface: rgb(255 255 255 / 86%);
+  --landing-hero-shade: rgb(8 10 15 / 20%);
+  --landing-frosted-surface: rgb(255 255 255 / 18%);
+  --landing-frosted-border: rgb(255 255 255 / 26%);
+  --landing-hero-shade-soft: rgb(8 10 15 / 12%);
+  --landing-hero-shade-strong: rgb(8 10 15 / 45%);
+  --landing-shadow-text: rgb(0 0 0 / 18%);
+  --landing-shadow-card: rgb(0 0 0 / 10%);
+  --landing-blue-line: rgb(24 62 112 / 22%);
+  --landing-blue-line-soft: rgb(24 62 112 / 6%);
+  --landing-blue-line-softer: rgb(24 62 112 / 4%);
+  --landing-black-faint: rgb(0 0 0 / 15%);
+  --landing-black-mid: rgb(0 0 0 / 20%);
+  --landing-black-strong: rgb(0 0 0 / 62%);
+  --landing-white-border: rgb(255 255 255 / 42%);
+  --landing-white-border-strong: rgb(255 255 255 / 55%);
+  --landing-closing-shade: rgb(8 10 15 / 54%);
+  --landing-closing-shade-soft: rgb(8 10 15 / 13%);
+  --landing-closing-shade-bottom: rgb(8 10 15 / 28%);
+  --landing-cursor-color: #ffffff;
+  --landing-cursor-outline: #111113;
+  --web-preview-map: #d6e3dc;
+  --web-preview-map-road: rgb(255 255 255 / 75%);
+  --web-preview-map-grid: rgb(77 106 89 / 10%);
+  --web-preview-map-label: rgb(50 78 91 / 62%);
+  --web-preview-map-pin: #d47b45;
+  --print-background: #0b0b0c;
+  --print-foreground: #f5f5f6;
+}
+
+.theme-light {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #111113;
+  --surface: #ffffff;
+  --surface-raised: #f5f5f6;
+  --border: rgb(17 17 19 / 12%);
+  --input: rgb(17 17 19 / 18%);
+  --muted: #68686f;
+  --muted-foreground: #52525a;
+  --primary: #111113;
+  --primary-foreground: #ffffff;
+  --secondary: #ededf0;
+  --secondary-foreground: #17171a;
+  --outline: rgb(17 17 19 / 20%);
+  --focus-ring: #315fcb;
+  --overlay: rgb(8 8 10 / 56%);
+  --danger: #b42318;
+  --success: #16794b;
+  --card-blue: #183e70;
+  --card-orange: #a3492d;
+  --card-green: #28513d;
+  --card-tone-foreground: #ffffff;
+  --card-blue-pastel: #d6e3ff;
+  --card-orange-pastel: #ffe0cc;
+  --card-green-pastel: #d9efcc;
+  --landing-nav-surface: rgb(255 255 255 / 86%);
+  --landing-hero-shade: rgb(8 10 15 / 20%);
+  --landing-frosted-surface: rgb(255 255 255 / 18%);
+  --landing-frosted-border: rgb(255 255 255 / 26%);
+  --landing-hero-shade-soft: rgb(8 10 15 / 12%);
+  --landing-hero-shade-strong: rgb(8 10 15 / 45%);
+  --landing-shadow-text: rgb(0 0 0 / 18%);
+  --landing-shadow-card: rgb(0 0 0 / 10%);
+  --landing-blue-line: rgb(24 62 112 / 22%);
+  --landing-blue-line-soft: rgb(24 62 112 / 6%);
+  --landing-blue-line-softer: rgb(24 62 112 / 4%);
+  --landing-black-faint: rgb(0 0 0 / 15%);
+  --landing-black-mid: rgb(0 0 0 / 20%);
+  --landing-black-strong: rgb(0 0 0 / 62%);
+  --landing-white-border: rgb(255 255 255 / 42%);
+  --landing-white-border-strong: rgb(255 255 255 / 55%);
+  --landing-closing-shade: rgb(8 10 15 / 54%);
+  --landing-closing-shade-soft: rgb(8 10 15 / 13%);
+  --landing-closing-shade-bottom: rgb(8 10 15 / 28%);
+  --landing-cursor-color: #111113;
+  --landing-cursor-outline: #ffffff;
+  --web-preview-map: #d6e3dc;
+  --web-preview-map-road: rgb(255 255 255 / 75%);
+  --web-preview-map-grid: rgb(77 106 89 / 10%);
+  --web-preview-map-label: rgb(50 78 91 / 62%);
+  --web-preview-map-pin: #d47b45;
+  --print-background: #ffffff;
+  --print-foreground: #111113;
+}

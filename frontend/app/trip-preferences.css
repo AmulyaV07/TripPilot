@@ -1,0 +1,141 @@
+/* Styles trip-specific preference sections and their selectable options. */
+.trip-preferences-page {
+  display: grid;
+  width: min(920px, 100%);
+  gap: var(--space-5);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-5) var(--space-7);
+  color: var(--foreground);
+}
+.trip-preferences-header,
+.trip-preferences-header > div:first-child {
+  display: grid;
+}
+.trip-preferences-header {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-4);
+}
+.trip-preferences-header > div:first-child {
+  gap: var(--space-2);
+}
+.trip-preferences-header > div:first-child > a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  color: var(--muted);
+  font-size: var(--text-caption-1-size);
+  text-decoration: none;
+}
+.trip-preferences-header h1 {
+  margin: 0;
+  font-family: var(--font-display-family);
+  font-size: var(--text-display-3-size);
+  letter-spacing: -0.04em;
+}
+.trip-preferences-header p,
+.trip-preference-section p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-body-4-size);
+}
+.trip-preferences-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-icon-lg);
+  color: var(--focus-ring);
+  background: var(--surface);
+}
+.trip-preferences-form {
+  display: grid;
+  gap: var(--space-3);
+}
+.trip-preference-section {
+  display: grid;
+  gap: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-icon-2xl);
+  padding: var(--space-5);
+  background: var(--surface);
+}
+.trip-preference-section h2 {
+  margin: 0;
+  font-size: 15px;
+}
+.trip-preference-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+.trip-preference-options label {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-chip);
+  padding: 0 var(--space-3);
+  color: var(--muted-foreground);
+  background: var(--surface-raised);
+  font-size: var(--text-caption-1-size);
+  cursor: pointer;
+}
+.trip-preference-options label.is-selected {
+  border-color: var(--focus-ring);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--focus-ring) 14%, var(--surface));
+}
+.trip-preference-options input {
+  accent-color: var(--focus-ring);
+}
+.trip-preferences-footer {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-4);
+}
+.trip-preferences-footer p {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 auto 0 0;
+  color: var(--success);
+  font-size: var(--text-body-4-size);
+}
+.trip-preferences-footer p[role="alert"] {
+  color: var(--danger);
+}
+.trip-preferences-state {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-icon-2xl);
+  padding: var(--space-6);
+  background: var(--surface);
+}
+.trip-preferences-state h1,
+.trip-preferences-state p {
+  margin: 0;
+}
+.trip-preferences-skeleton {
+  height: 520px;
+  border-radius: var(--radius-icon-2xl);
+}
+@media (max-width: 600px) {
+  .trip-preferences-page {
+    padding: var(--space-4) var(--space-3) var(--space-6);
+  }
+  .trip-preference-section {
+    padding: var(--space-4);
+  }
+  .trip-preferences-header {
+    grid-template-columns: 1fr auto;
+  }
+}

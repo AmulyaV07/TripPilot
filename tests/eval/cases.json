@@ -1,0 +1,660 @@
+{
+  "version": "2.0",
+  "description": "Phase 10 evaluation cases — 24 deterministic fixture runs. Each case: { id, category, request, mockFailures, llmScript?, injectedItems?, expected: { finalStatus, failedStage?, errorCode? } }. Categories: invalid-input 6, unknown-or-infeasible-place 4, critical-agent-down 3, optional-agent-down 3, budget-too-low 3, hallucination-injected 3, happy-path 2.",
+  "categories": {
+    "invalid-input": 6,
+    "unknown-or-infeasible-place": 4,
+    "critical-agent-down": 3,
+    "optional-agent-down": 3,
+    "budget-too-low": 3,
+    "hallucination-injected": 3,
+    "happy-path": 2
+  },
+  "cases": [
+    {
+      "id": "inv-01",
+      "category": "invalid-input",
+      "name": "Missing origin city",
+      "request": {
+        "origin": { "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 2,
+        "budget": 25000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "validate-request",
+        "errorCode": "INVALID_REQUEST"
+      }
+    },
+    {
+      "id": "inv-02",
+      "category": "invalid-input",
+      "name": "Zero travelers",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 0,
+        "budget": 25000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "validate-request",
+        "errorCode": "INVALID_REQUEST"
+      }
+    },
+    {
+      "id": "inv-03",
+      "category": "invalid-input",
+      "name": "Past departure date",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2020-01-01",
+        "returnDate": "2020-01-05",
+        "travelers": 1,
+        "budget": 15000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "validate-request",
+        "errorCode": "INVALID_REQUEST"
+      }
+    },
+    {
+      "id": "inv-04",
+      "category": "invalid-input",
+      "name": "Return before departure",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-10",
+        "returnDate": "2027-02-05",
+        "travelers": 1,
+        "budget": 15000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "validate-request",
+        "errorCode": "INVALID_REQUEST"
+      }
+    },
+    {
+      "id": "inv-05",
+      "category": "invalid-input",
+      "name": "Negative budget",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": -1000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "validate-request",
+        "errorCode": "INVALID_REQUEST"
+      }
+    },
+    {
+      "id": "inv-06",
+      "category": "invalid-input",
+      "name": "Missing destination city",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 20000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "validate-request",
+        "errorCode": "INVALID_REQUEST"
+      }
+    },
+
+    {
+      "id": "unk-01",
+      "category": "unknown-or-infeasible-place",
+      "name": "Unknown destination (Atlantis)",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Atlantis", "country": "Unknown" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "resolve-places",
+        "errorCode": "UNKNOWN_ENTITY"
+      }
+    },
+    {
+      "id": "unk-02",
+      "category": "unknown-or-infeasible-place",
+      "name": "Unknown origin (Shangri-La)",
+      "request": {
+        "origin": { "city": "Shangri-La", "country": "Unknown" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "resolve-places",
+        "errorCode": "UNKNOWN_ENTITY"
+      }
+    },
+    {
+      "id": "unk-03",
+      "category": "unknown-or-infeasible-place",
+      "name": "Unknown destination (Wakanda)",
+      "request": {
+        "origin": { "city": "Mumbai", "country": "India" },
+        "destination": { "city": "Wakanda", "country": "Unknown" },
+        "departureDate": "2027-03-01",
+        "returnDate": "2027-03-04",
+        "travelers": 2,
+        "budget": 30000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "resolve-places",
+        "errorCode": "UNKNOWN_ENTITY"
+      }
+    },
+    {
+      "id": "unk-04",
+      "category": "unknown-or-infeasible-place",
+      "name": "Unknown origin (Narnia)",
+      "request": {
+        "origin": { "city": "Narnia", "country": "Unknown" },
+        "destination": { "city": "Jaipur", "country": "India" },
+        "departureDate": "2027-03-01",
+        "returnDate": "2027-03-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "resolve-places",
+        "errorCode": "UNKNOWN_ENTITY"
+      }
+    },
+
+    {
+      "id": "crit-01",
+      "category": "critical-agent-down",
+      "name": "Flights upstream error still offers ground transport",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "mockFailures": { "flights": "UpstreamError: transport unavailable" },
+      "expected": {
+        "finalStatus": "complete"
+      }
+    },
+    {
+      "id": "crit-02",
+      "category": "critical-agent-down",
+      "name": "Stay agent fails (stays upstream error)",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "mockFailures": { "stays": "UpstreamError: stays unavailable" },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "stay",
+        "errorCode": "UPSTREAM_FAILURE"
+      }
+    },
+    {
+      "id": "crit-03",
+      "category": "critical-agent-down",
+      "name": "Both transport and stay fail",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "mockFailures": {
+        "flights": "UpstreamError: transport unavailable",
+        "stays": "UpstreamError: stays unavailable"
+      },
+      "expected": { "finalStatus": "failed", "errorCode": "UPSTREAM_FAILURE" }
+    },
+
+    {
+      "id": "opt-01",
+      "category": "optional-agent-down",
+      "name": "Weather agent degraded",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "mockFailures": { "weather": "Error: weather unavailable" },
+      "expected": { "finalStatus": "partial" }
+    },
+    {
+      "id": "opt-02",
+      "category": "optional-agent-down",
+      "name": "Attractions agent degraded",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "mockFailures": { "attractions": "Error: attractions unavailable" },
+      "expected": { "finalStatus": "partial" }
+    },
+    {
+      "id": "opt-03",
+      "category": "optional-agent-down",
+      "name": "Both weather and attractions degraded",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 1,
+        "budget": 25000
+      },
+      "mockFailures": {
+        "weather": "Error: weather unavailable",
+        "attractions": "Error: attractions unavailable"
+      },
+      "expected": { "finalStatus": "partial" }
+    },
+
+    {
+      "id": "bud-01",
+      "category": "budget-too-low",
+      "name": "Fixed with one re-plan",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-05",
+        "travelers": 1,
+        "budget": 16000
+      },
+      "expected": { "finalStatus": "complete" }
+    },
+    {
+      "id": "bud-02",
+      "category": "budget-too-low",
+      "name": "Fixed with two re-plans",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-05",
+        "travelers": 1,
+        "budget": 15000
+      },
+      "expected": { "finalStatus": "complete" }
+    },
+    {
+      "id": "bud-03",
+      "category": "budget-too-low",
+      "name": "Impossible budget fails after two re-plans",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-05",
+        "travelers": 1,
+        "budget": 2000
+      },
+      "expected": {
+        "finalStatus": "failed",
+        "failedStage": "finalize-failure",
+        "errorCode": "BUDGET_EXCEEDED"
+      }
+    },
+
+    {
+      "id": "fake-01",
+      "category": "hallucination-injected",
+      "name": "Fake hotel injected by LLM",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-05",
+        "travelers": 1,
+        "budget": 15000
+      },
+      "llmScript": [
+        {
+          "kind": "valid",
+          "itinerary": {
+            "days": [
+              {
+                "date": "2027-02-01",
+                "items": [
+                  {
+                    "id": "d1-flight",
+                    "title": "Fly to Goa",
+                    "entityIds": ["flt-blr-goi-qp1401"],
+                    "estimatedCost": 3650
+                  },
+                  {
+                    "id": "d1-fake",
+                    "title": "Hotel Atlantis Grand",
+                    "entityIds": ["hotel-atlantis-grand"],
+                    "estimatedCost": 0
+                  },
+                  {
+                    "id": "d1-stay",
+                    "title": "Check in to the approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 7600
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-02",
+                "items": [
+                  {
+                    "id": "d2-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-03",
+                "items": [
+                  {
+                    "id": "d3-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-04",
+                "items": [
+                  {
+                    "id": "d4-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-05",
+                "items": [
+                  {
+                    "id": "d5-return",
+                    "title": "Return home",
+                    "entityIds": ["flt-blr-goi-qp1401"],
+                    "estimatedCost": 0
+                  }
+                ]
+              }
+            ],
+            "currency": "INR",
+            "estimatedTotal": 11250
+          }
+        },
+        { "kind": "grounded" }
+      ],
+      "injectedItems": ["hotel-atlantis-grand"],
+      "expected": { "finalStatus": "complete" }
+    },
+    {
+      "id": "fake-02",
+      "category": "hallucination-injected",
+      "name": "Fake flight injected by LLM",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-05",
+        "travelers": 1,
+        "budget": 15000
+      },
+      "llmScript": [
+        {
+          "kind": "valid",
+          "itinerary": {
+            "days": [
+              {
+                "date": "2027-02-01",
+                "items": [
+                  {
+                    "id": "d1-fake-flight",
+                    "title": "Fly on Magic Carpet",
+                    "entityIds": ["magic-carpet-air"],
+                    "estimatedCost": 0
+                  },
+                  {
+                    "id": "d1-stay",
+                    "title": "Check in to the approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 7600
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-02",
+                "items": [
+                  {
+                    "id": "d2-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-03",
+                "items": [
+                  {
+                    "id": "d3-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-04",
+                "items": [
+                  {
+                    "id": "d4-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-05",
+                "items": [
+                  {
+                    "id": "d5-return",
+                    "title": "Return home",
+                    "entityIds": ["flt-blr-goi-qp1401"],
+                    "estimatedCost": 0
+                  }
+                ]
+              }
+            ],
+            "currency": "INR",
+            "estimatedTotal": 7600
+          }
+        },
+        { "kind": "grounded" }
+      ],
+      "injectedItems": ["magic-carpet-air"],
+      "expected": { "finalStatus": "complete" }
+    },
+    {
+      "id": "fake-03",
+      "category": "hallucination-injected",
+      "name": "Fake attraction injected by LLM",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-05",
+        "travelers": 1,
+        "budget": 15000
+      },
+      "llmScript": [
+        {
+          "kind": "valid",
+          "itinerary": {
+            "days": [
+              {
+                "date": "2027-02-01",
+                "items": [
+                  {
+                    "id": "d1-flight",
+                    "title": "Fly to Goa",
+                    "entityIds": ["flt-blr-goi-qp1401"],
+                    "estimatedCost": 3650
+                  },
+                  {
+                    "id": "d1-stay",
+                    "title": "Check in to the approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 7600
+                  },
+                  {
+                    "id": "d1-fake-attr",
+                    "title": "Visit Lost City of Gold",
+                    "entityIds": ["lost-city-gold"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-02",
+                "items": [
+                  {
+                    "id": "d2-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  },
+                  {
+                    "id": "d2-fake-attr",
+                    "title": "Visit Lost City of Gold",
+                    "entityIds": ["lost-city-gold"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-03",
+                "items": [
+                  {
+                    "id": "d3-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-04",
+                "items": [
+                  {
+                    "id": "d4-stay",
+                    "title": "Night at approved stay",
+                    "entityIds": ["stay-goa-palolem"],
+                    "estimatedCost": 0
+                  }
+                ]
+              },
+              {
+                "date": "2027-02-05",
+                "items": [
+                  {
+                    "id": "d5-return",
+                    "title": "Return home",
+                    "entityIds": ["flt-blr-goi-qp1401"],
+                    "estimatedCost": 0
+                  }
+                ]
+              }
+            ],
+            "currency": "INR",
+            "estimatedTotal": 11250
+          }
+        },
+        { "kind": "grounded" }
+      ],
+      "injectedItems": ["lost-city-gold"],
+      "expected": { "finalStatus": "complete" }
+    },
+
+    {
+      "id": "happy-01",
+      "category": "happy-path",
+      "name": "Bengaluru to Goa (4 days, 2 travelers)",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "Goa", "country": "India" },
+        "departureDate": "2027-02-01",
+        "returnDate": "2027-02-04",
+        "travelers": 2,
+        "budget": 25000
+      },
+      "expected": { "finalStatus": "complete" }
+    },
+    {
+      "id": "happy-02",
+      "category": "happy-path",
+      "name": "Bengaluru to New Delhi (4 days, 2 travelers)",
+      "request": {
+        "origin": { "city": "Bengaluru", "country": "India" },
+        "destination": { "city": "New Delhi", "country": "India" },
+        "departureDate": "2027-03-01",
+        "returnDate": "2027-03-04",
+        "travelers": 2,
+        "budget": 50000
+      },
+      "expected": { "finalStatus": "complete" }
+    }
+  ],
+  "liveModeCases": ["happy-01", "happy-02", "bud-01", "opt-01", "fake-01"]
+}

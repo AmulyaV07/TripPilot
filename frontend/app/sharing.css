@@ -1,0 +1,145 @@
+/* Styles the share dialog, the public shared trip and the invite screen. */
+.share-dialog {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border);
+}
+.share-dialog:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+.share-dialog h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin: 0;
+  font-size: var(--text-heading-3-size);
+}
+.share-muted {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-caption-size);
+}
+.share-link-row {
+  display: flex;
+  gap: var(--space-2);
+}
+.share-link-row input {
+  flex: 1;
+}
+.share-invite-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 120px auto;
+  gap: var(--space-2);
+}
+.share-invite-form select,
+.share-invites select {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--input);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  color: var(--foreground);
+  font: inherit;
+}
+.share-invites {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.share-invites li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.share-invites li span {
+  display: grid;
+  flex: 1;
+}
+.share-invites small {
+  color: var(--muted);
+  text-transform: capitalize;
+}
+.shared-trip,
+.invite-page {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--max-width-lg);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-5) var(--space-7);
+  color: var(--foreground);
+}
+.shared-trip h1,
+.invite-page h1 {
+  margin: var(--space-1) 0;
+  font-size: var(--text-display-3-size);
+  letter-spacing: -0.04em;
+}
+.share-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin: 0;
+  color: var(--accent);
+  font-size: var(--text-caption-size);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.shared-trip-cost {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.shared-trip-cost strong {
+  font-size: var(--text-heading-2-size);
+}
+.shared-trip-cost span,
+.shared-trip-cost small {
+  color: var(--muted);
+}
+.shared-trip-days {
+  display: grid;
+  gap: var(--space-3);
+}
+.shared-trip-day {
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.shared-trip-day h2 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-heading-3-size);
+}
+.shared-trip-day ul {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.shared-trip-day li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.shared-trip-day li span {
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  .share-invite-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.trip-header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}

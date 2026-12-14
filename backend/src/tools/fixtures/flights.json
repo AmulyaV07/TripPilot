@@ -1,0 +1,188 @@
+[
+  {
+    "origin": "Bengaluru",
+    "destination": "Goa",
+    "options": [
+      {
+        "id": "flt-blr-goi-6e611",
+        "name": "IndiGo 6E 611",
+        "departTime": "06:40",
+        "durationMinutes": 75,
+        "pricePerTraveler": 4200
+      },
+      {
+        "id": "flt-blr-goi-qp1401",
+        "name": "Akasa QP 1401",
+        "departTime": "14:10",
+        "durationMinutes": 80,
+        "pricePerTraveler": 3650
+      }
+    ]
+  },
+  {
+    "origin": "Goa",
+    "destination": "Bengaluru",
+    "options": [
+      {
+        "id": "flt-goi-blr-6e612",
+        "name": "IndiGo 6E 612",
+        "departTime": "09:25",
+        "durationMinutes": 75,
+        "pricePerTraveler": 4100
+      },
+      {
+        "id": "flt-goi-blr-qp1402",
+        "name": "Akasa QP 1402",
+        "departTime": "19:05",
+        "durationMinutes": 80,
+        "pricePerTraveler": 3550
+      }
+    ]
+  },
+  {
+    "origin": "Mumbai",
+    "destination": "Goa",
+    "options": [
+      {
+        "id": "flt-bom-goi-6e521",
+        "name": "IndiGo 6E 521",
+        "departTime": "07:50",
+        "durationMinutes": 65,
+        "pricePerTraveler": 3100
+      },
+      {
+        "id": "flt-bom-goi-sg281",
+        "name": "SpiceJet SG 281",
+        "departTime": "16:35",
+        "durationMinutes": 70,
+        "pricePerTraveler": 2890
+      }
+    ]
+  },
+  {
+    "origin": "Goa",
+    "destination": "Mumbai",
+    "options": [
+      {
+        "id": "flt-goi-bom-6e522",
+        "name": "IndiGo 6E 522",
+        "departTime": "09:30",
+        "durationMinutes": 65,
+        "pricePerTraveler": 3000
+      },
+      {
+        "id": "flt-goi-bom-sg282",
+        "name": "SpiceJet SG 282",
+        "departTime": "18:20",
+        "durationMinutes": 70,
+        "pricePerTraveler": 2790
+      }
+    ]
+  },
+  {
+    "origin": "Bengaluru",
+    "destination": "Kochi",
+    "options": [
+      {
+        "id": "flt-blr-cok-6e763",
+        "name": "IndiGo 6E 763",
+        "departTime": "08:15",
+        "durationMinutes": 70,
+        "pricePerTraveler": 3300
+      }
+    ]
+  },
+  {
+    "origin": "Kochi",
+    "destination": "Bengaluru",
+    "options": [
+      {
+        "id": "flt-cok-blr-6e764",
+        "name": "IndiGo 6E 764",
+        "departTime": "10:00",
+        "durationMinutes": 70,
+        "pricePerTraveler": 3200
+      }
+    ]
+  },
+  {
+    "origin": "Bengaluru",
+    "destination": "New Delhi",
+    "options": [
+      {
+        "id": "flt-blr-del-6e201",
+        "name": "IndiGo 6E 201",
+        "departTime": "06:00",
+        "durationMinutes": 165,
+        "pricePerTraveler": 5800
+      },
+      {
+        "id": "flt-blr-del-ai401",
+        "name": "Air India AI 401",
+        "departTime": "14:30",
+        "durationMinutes": 170,
+        "pricePerTraveler": 6200
+      }
+    ]
+  },
+  {
+    "origin": "New Delhi",
+    "destination": "Bengaluru",
+    "options": [
+      {
+        "id": "flt-del-blr-6e202",
+        "name": "IndiGo 6E 202",
+        "departTime": "09:45",
+        "durationMinutes": 165,
+        "pricePerTraveler": 5700
+      },
+      {
+        "id": "flt-del-blr-ai402",
+        "name": "Air India AI 402",
+        "departTime": "18:15",
+        "durationMinutes": 170,
+        "pricePerTraveler": 6100
+      }
+    ]
+  },
+  {
+    "origin": "Bengaluru",
+    "destination": "Jaipur",
+    "options": [
+      {
+        "id": "flt-blr-jai-6e301",
+        "name": "IndiGo 6E 301",
+        "departTime": "07:15",
+        "durationMinutes": 130,
+        "pricePerTraveler": 4800
+      },
+      {
+        "id": "flt-blr-jai-sg401",
+        "name": "SpiceJet SG 401",
+        "departTime": "15:45",
+        "durationMinutes": 135,
+        "pricePerTraveler": 4300
+      }
+    ]
+  },
+  {
+    "origin": "Jaipur",
+    "destination": "Bengaluru",
+    "options": [
+      {
+        "id": "flt-jai-blr-6e302",
+        "name": "IndiGo 6E 302",
+        "departTime": "10:00",
+        "durationMinutes": 130,
+        "pricePerTraveler": 4700
+      },
+      {
+        "id": "flt-jai-blr-sg402",
+        "name": "SpiceJet SG 402",
+        "departTime": "18:30",
+        "durationMinutes": 135,
+        "pricePerTraveler": 4200
+      }
+    ]
+  }
+]

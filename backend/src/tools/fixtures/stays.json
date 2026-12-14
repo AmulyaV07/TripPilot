@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Goa",
+    "stays": [
+      {
+        "id": "stay-goa-anjuna",
+        "name": "Sample lodging · Anjuna area",
+        "area": "Anjuna",
+        "lat": 15.5735,
+        "lng": 73.7407,
+        "perNightEstimate": 3200
+      },
+      {
+        "id": "stay-goa-fontainhas",
+        "name": "Sample lodging · Panjim area",
+        "area": "Panjim",
+        "lat": 15.4989,
+        "lng": 73.8278,
+        "perNightEstimate": 2600
+      },
+      {
+        "id": "stay-goa-palolem",
+        "name": "Sample lodging · Palolem area",
+        "area": "Palolem",
+        "lat": 15.01,
+        "lng": 74.0233,
+        "perNightEstimate": 1900
+      }
+    ]
+  },
+  {
+    "city": "Bengaluru",
+    "stays": [
+      {
+        "id": "stay-blr-indiranagar",
+        "name": "Sample lodging · Indiranagar area",
+        "area": "Indiranagar",
+        "lat": 12.9719,
+        "lng": 77.6412,
+        "perNightEstimate": 4100
+      },
+      {
+        "id": "stay-blr-jayanagar",
+        "name": "Sample lodging · Jayanagar area",
+        "area": "Jayanagar",
+        "lat": 12.925,
+        "lng": 77.5938,
+        "perNightEstimate": 2800
+      }
+    ]
+  },
+  {
+    "city": "Mumbai",
+    "stays": [
+      {
+        "id": "stay-mum-bandra",
+        "name": "Sample lodging · Bandra West area",
+        "area": "Bandra West",
+        "lat": 19.0544,
+        "lng": 72.832,
+        "perNightEstimate": 4500
+      },
+      {
+        "id": "stay-mum-colaba",
+        "name": "Sample lodging · Colaba area",
+        "area": "Colaba",
+        "lat": 18.9217,
+        "lng": 72.8347,
+        "perNightEstimate": 5200
+      }
+    ]
+  },
+  {
+    "city": "New Delhi",
+    "stays": [
+      {
+        "id": "stay-del-khan-market",
+        "name": "Sample lodging · Khan Market area",
+        "area": "Khan Market",
+        "lat": 28.5983,
+        "lng": 77.2282,
+        "perNightEstimate": 4800
+      },
+      {
+        "id": "stay-del-connaught",
+        "name": "Sample lodging · Connaught Place area",
+        "area": "Connaught Place",
+        "lat": 28.6315,
+        "lng": 77.2167,
+        "perNightEstimate": 3800
+      }
+    ]
+  },
+  {
+    "city": "Jaipur",
+    "stays": [
+      {
+        "id": "stay-jpr-bani-park",
+        "name": "Sample lodging · Bani Park area",
+        "area": "Bani Park",
+        "lat": 26.9234,
+        "lng": 75.7893,
+        "perNightEstimate": 2600
+      },
+      {
+        "id": "stay-jpr-c-scheme",
+        "name": "Sample lodging · C-Scheme area",
+        "area": "C-Scheme",
+        "lat": 26.9083,
+        "lng": 75.8073,
+        "perNightEstimate": 3200
+      }
+    ]
+  },
+  {
+    "city": "Kochi",
+    "stays": [
+      {
+        "id": "stay-koc-fort-kochi",
+        "name": "Sample lodging · Fort Kochi area",
+        "area": "Fort Kochi",
+        "lat": 9.9667,
+        "lng": 76.2422,
+        "perNightEstimate": 2400
+      },
+      {
+        "id": "stay-koc-marine-drive",
+        "name": "Sample lodging · Marine Drive area",
+        "area": "Marine Drive",
+        "lat": 9.9749,
+        "lng": 76.2795,
+        "perNightEstimate": 3000
+      }
+    ]
+  },
+  {
+    "city": "Udaipur",
+    "stays": [
+      {
+        "id": "stay-udr-lake-palace",
+        "name": "Sample lodging · Ambrai ghat area",
+        "area": "Ambrai ghat",
+        "lat": 24.5764,
+        "lng": 73.6835,
+        "perNightEstimate": 3400
+      },
+      {
+        "id": "stay-udr-old-city",
+        "name": "Sample lodging · Lal ghat area",
+        "area": "Lal ghat",
+        "lat": 24.5834,
+        "lng": 73.6865,
+        "perNightEstimate": 2200
+      }
+    ]
+  }
+]

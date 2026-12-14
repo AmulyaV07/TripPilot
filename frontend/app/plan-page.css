@@ -1,0 +1,293 @@
+/* Styles the Plan a trip screen: request form, what runs, and the live result. */
+.plan-page {
+  display: grid;
+  gap: var(--space-5);
+  max-width: var(--max-width-xl);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-5) var(--space-7);
+  color: var(--foreground);
+}
+.plan-page-heading h1 {
+  margin: var(--space-1) 0;
+  font-family: var(--font-display-family);
+  font-size: var(--text-display-3-size);
+  letter-spacing: -0.04em;
+}
+.plan-page-heading p {
+  max-width: 620px;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-body-3-size);
+  line-height: 1.6;
+}
+.plan-page-grid {
+  display: grid;
+  align-items: start;
+  gap: var(--space-4);
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.85fr);
+}
+.plan-card,
+.plan-side-card,
+.plan-run {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-icon-2xl);
+  background: var(--surface);
+}
+.plan-card {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-5);
+}
+.plan-card-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.plan-card-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: var(--radius-icon-sm);
+  background: var(--secondary);
+}
+.plan-card-head div {
+  display: grid;
+  gap: var(--space-1);
+}
+.plan-card-head strong {
+  font-family: var(--font-display-family);
+  font-size: 17px;
+}
+.plan-card-head small {
+  color: var(--muted);
+  font-size: var(--text-caption-1-size);
+}
+.plan-field-pair {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.plan-field {
+  display: grid;
+  gap: var(--space-2);
+  color: var(--muted-foreground);
+  font-size: var(--text-caption-1-size);
+  font-weight: 600;
+}
+.plan-field .ui-input {
+  min-height: 40px;
+  font-weight: 400;
+}
+.plan-field small {
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+  font-weight: 400;
+}
+.plan-field-error {
+  color: var(--danger);
+}
+.plan-form-error {
+  margin: 0;
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-field);
+  padding: var(--space-3) var(--space-3);
+  color: var(--danger);
+  font-size: var(--text-body-4-size);
+}
+.plan-submit {
+  min-height: 44px;
+  gap: var(--space-2);
+}
+.plan-card-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+  line-height: 1.6;
+}
+.plan-side {
+  display: grid;
+  gap: var(--space-3);
+}
+.plan-side-card {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+.plan-side-card h2 {
+  margin: 0;
+  font-family: var(--font-display-family);
+  font-size: var(--text-body-1-size);
+}
+.plan-side-card ul {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.plan-side-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+.plan-side-card li > span {
+  display: grid;
+  width: 27px;
+  height: 27px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: var(--radius-icon-sm);
+  background: var(--secondary);
+}
+.plan-side-card li div {
+  display: grid;
+  gap: var(--space-1);
+}
+.plan-side-card strong {
+  font-size: var(--text-body-4-size);
+}
+.plan-side-card small {
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+}
+.plan-side-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-caption-1-size);
+  line-height: 1.6;
+}
+.plan-side-tips li {
+  color: var(--muted-foreground);
+  font-size: var(--text-caption-1-size);
+  line-height: 1.5;
+}
+.plan-run {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-5);
+}
+.plan-run-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.plan-run-heading h2 {
+  margin: var(--space-1) 0;
+  font-family: var(--font-display-family);
+  font-size: 22px;
+}
+.plan-run-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-body-4-size);
+}
+.plan-run-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  border-radius: var(--radius-chip);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-caption-1-size);
+  text-transform: capitalize;
+}
+.plan-run-badge.is-ok {
+  background: color-mix(in srgb, var(--success) 18%, transparent);
+  color: var(--success);
+}
+.plan-run-badge.is-failed {
+  background: color-mix(in srgb, var(--danger) 16%, transparent);
+  color: var(--danger);
+}
+.plan-run-badge.is-running {
+  background: var(--secondary);
+  color: var(--foreground);
+}
+.plan-result {
+  display: grid;
+  gap: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-icon-xl);
+  padding: var(--space-4);
+  background: var(--surface-raised);
+}
+.plan-result.is-failed {
+  border-color: color-mix(in srgb, var(--danger) 45%, var(--border));
+}
+.plan-result-stats {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+.plan-result-stats span {
+  display: grid;
+  gap: var(--space-1);
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+}
+.plan-result-stats strong {
+  color: var(--foreground);
+  font-size: var(--text-body-1-size);
+  font-variant-numeric: tabular-nums;
+}
+.plan-result p {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: var(--text-body-4-size);
+  line-height: 1.6;
+}
+.plan-failure-title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--danger) !important;
+  font-weight: 700;
+}
+.plan-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.plan-result-actions .ui-button {
+  min-height: 38px;
+}
+.plan-run-foot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-caption-1-size);
+}
+@media (max-width: 900px) {
+  .plan-page {
+    padding: var(--space-4) var(--space-3) var(--space-6);
+  }
+  .plan-page-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .plan-field-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .plan-card,
+  .plan-run {
+    padding: var(--space-4);
+  }
+}
+
+.plan-assumed {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 12px;
+}
+
+.plan-assumed ul {
+  margin: 0;
+  padding-left: 18px;
+  list-style: disc;
+}

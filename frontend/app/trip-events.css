@@ -1,0 +1,70 @@
+/* Styles the local events panel on the trip page. */
+.trip-events {
+  display: grid;
+  gap: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  padding: var(--space-4);
+  background: var(--surface);
+}
+.trip-events header h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-1) 0 0;
+  font-family: var(--font-display-family);
+  font-size: var(--text-display-4-size);
+  letter-spacing: -0.02em;
+}
+.trip-events-list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.trip-events-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-2);
+}
+.trip-events-list li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.trip-events-list li > div {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.trip-events-list strong {
+  overflow: hidden;
+  font-size: var(--text-body-4-size);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.trip-events-list span {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+}
+.trip-events-list a {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--foreground);
+  font-size: var(--text-caption-2-size);
+  text-decoration: none;
+}
+.trip-events-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-caption-2-size);
+  line-height: 1.5;
+}

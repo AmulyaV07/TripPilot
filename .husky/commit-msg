@@ -1,0 +1,5 @@
+#!/bin/sh
+# Strips assistant/co-author attribution trailers from commit messages.
+sed -i.bak -E '/^[Cc]o-[Aa]uthored-[Bb]y:/d;/^[Gg]enerated (with|by)/d;/^[^A-Za-z0-9]*[Gg]enerated (with|by)/d' "$1"
+rm -f "$1.bak"
+exit 0

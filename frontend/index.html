@@ -1,0 +1,52 @@
+<!-- Provides the Vite document shell for the React application. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Build a day-by-day itinerary, save places, and estimate trip costs."
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TripPilot" />
+    <meta property="og:title" content="TripPilot — Travel planner" />
+    <meta
+      property="og:description"
+      content="Build a day-by-day itinerary, save places, and estimate trip costs."
+    />
+    <meta property="og:image" content="/images/landing/hero-santorini.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TripPilot — Travel planner" />
+    <meta
+      name="twitter:description"
+      content="Build a day-by-day itinerary, save places, and estimate trip costs."
+    />
+    <meta name="twitter:image" content="/images/landing/hero-santorini.webp" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/loading.css" />
+    <noscript>
+      <style>
+        .trip-loader--startup {
+          display: none;
+        }
+      </style>
+    </noscript>
+    <title>TripPilot — Travel planner</title>
+  </head>
+  <body>
+    <div id="root">
+      <div class="trip-loader trip-loader--startup" role="status">
+        <span class="trip-loader__mark" aria-hidden="true">
+          <span class="trip-loader__orbit"></span>
+        </span>
+        <span class="trip-loader__name">TripPilot</span>
+        <p class="trip-loader__message">Getting TripPilot ready…</p>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to use the TripPilot planner.</noscript>
+    <script type="module" src="/main.jsx"></script>
+  </body>
+</html>

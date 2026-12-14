@@ -1,0 +1,39 @@
+# .github/workflows/ci.yml
+# Purpose: lint, test, build and evaluate every push to main and every pull request.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Test
+        run: npm test
+      - name: Build every workspace
+        run: npm run build
+      - name: Evaluation suite
+        run: npm run eval
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Offline browser checks
+        run: npx playwright test
+      - name: API-backed browser checks
+        run: npx playwright test --config playwright.live.config.js
+      - name: Dependency audit (report only)
+        run: npm audit --audit-level=high || true

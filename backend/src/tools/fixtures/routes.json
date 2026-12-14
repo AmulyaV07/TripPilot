@@ -1,0 +1,62 @@
+[
+  {
+    "origin": "Bengaluru",
+    "destination": "Goa",
+    "distanceKm": 560,
+    "durationMinutes": 600
+  },
+  {
+    "origin": "Goa",
+    "destination": "Bengaluru",
+    "distanceKm": 560,
+    "durationMinutes": 600
+  },
+  {
+    "origin": "Mumbai",
+    "destination": "Goa",
+    "distanceKm": 590,
+    "durationMinutes": 660
+  },
+  {
+    "origin": "Goa",
+    "destination": "Mumbai",
+    "distanceKm": 590,
+    "durationMinutes": 660
+  },
+  {
+    "origin": "Bengaluru",
+    "destination": "Kochi",
+    "distanceKm": 545,
+    "durationMinutes": 570
+  },
+  {
+    "origin": "Kochi",
+    "destination": "Bengaluru",
+    "distanceKm": 545,
+    "durationMinutes": 570
+  },
+  {
+    "origin": "Bengaluru",
+    "destination": "New Delhi",
+    "distanceKm": 1740,
+    "durationMinutes": 1680
+  },
+  {
+    "origin": "New Delhi",
+    "destination": "Bengaluru",
+    "distanceKm": 1740,
+    "durationMinutes": 1680
+  },
+  {
+    "origin": "Bengaluru",
+    "destination": "Jaipur",
+    "distanceKm": 1450,
+    "durationMinutes": 1380
+  },
+  {
+    "origin": "Jaipur",
+    "destination": "Bengaluru",
+    "distanceKm": 1450,
+    "durationMinutes": 1380
+  }
+]

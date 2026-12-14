@@ -1,0 +1,869 @@
+[
+  {
+    "city": "Delhi",
+    "state": "Delhi",
+    "places": [
+      {
+        "name": "Red Fort",
+        "lat": 28.65583333,
+        "lng": 77.24083333,
+        "note": "Historical Mughal fort in Delhi, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Delhi_fort.jpg/960px-Delhi_fort.jpg",
+        "url": "https://en.wikipedia.org/wiki/Red_Fort"
+      },
+      {
+        "name": "Qutb Minar",
+        "lat": 28.524355,
+        "lng": 77.185248,
+        "note": "Minaret in the Mehrauli area of Delhi, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Qutb_Minar_2022.jpg/960px-Qutb_Minar_2022.jpg",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Minar"
+      },
+      {
+        "name": "Humayun's Tomb",
+        "lat": 28.59327778,
+        "lng": 77.25069444,
+        "note": "Mausoleum in Delhi, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tomb_of_Humayun%2C_Delhi.jpg/960px-Tomb_of_Humayun%2C_Delhi.jpg",
+        "url": "https://en.wikipedia.org/wiki/Humayun%27s_tomb"
+      },
+      {
+        "name": "India Gate",
+        "lat": 28.61286389,
+        "lng": 77.22930556,
+        "note": "War memorial arch in New Delhi, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/India_Gate_front.jpg/960px-India_Gate_front.jpg",
+        "url": "https://en.wikipedia.org/wiki/India_Gate"
+      },
+      {
+        "name": "Lotus Temple",
+        "lat": 28.553328,
+        "lng": 77.258456,
+        "note": "Baháʼí House of Worship in New Delhi, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/LotusDelhi.jpg/960px-LotusDelhi.jpg",
+        "url": "https://en.wikipedia.org/wiki/Lotus_Temple"
+      },
+      {
+        "name": "Swaminarayan Akshardham",
+        "lat": 28.6125,
+        "lng": 77.27722222,
+        "note": "Spiritual and cultural Mandir dedicated to harmony",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/New_Delhi_Temple.jpg",
+        "url": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)"
+      }
+    ]
+  },
+  {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "places": [
+      {
+        "name": "Gateway of India",
+        "lat": 18.92198263,
+        "lng": 72.83465811,
+        "note": "Landmark monument in Mumbai, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mumbai_03-2016_30_Gateway_of_India.jpg/960px-Mumbai_03-2016_30_Gateway_of_India.jpg",
+        "url": "https://en.wikipedia.org/wiki/Gateway_of_India"
+      },
+      {
+        "name": "Chhatrapati Shivaji Terminus",
+        "lat": 18.93985,
+        "lng": 72.83544,
+        "note": "Historic terminal train station in Mumbai, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Chhatrapati_shivaji_terminus%2C_esterno_01.jpg/960px-Chhatrapati_shivaji_terminus%2C_esterno_01.jpg",
+        "url": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Terminus"
+      },
+      {
+        "name": "Marine Drive",
+        "lat": 18.944,
+        "lng": 72.823,
+        "note": "Promenade in Maharashtra, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mumbai_03-2016_27_skyline_at_Marine_Drive.jpg/960px-Mumbai_03-2016_27_skyline_at_Marine_Drive.jpg",
+        "url": "https://en.wikipedia.org/wiki/Marine_Drive,_Mumbai"
+      },
+      {
+        "name": "Elephanta Caves",
+        "lat": 18.96333333,
+        "lng": 72.93138889,
+        "note": "Collection of cave temples in Maharashtra, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Elephanta_Caves_Trimurti.jpg/960px-Elephanta_Caves_Trimurti.jpg",
+        "url": "https://en.wikipedia.org/wiki/Elephanta_Caves"
+      },
+      {
+        "name": "Siddhivinayak Temple",
+        "lat": 19.01692,
+        "lng": 72.830409,
+        "note": "Hindu temple dedicated to Ganesha in Mumbai",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Shree_Siddhivinayak_Temple_Mumbai.jpg/960px-Shree_Siddhivinayak_Temple_Mumbai.jpg",
+        "url": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Mumbai"
+      },
+      {
+        "name": "Haji Ali Dargah",
+        "lat": 18.985,
+        "lng": 72.81,
+        "note": "Dargah and mosque near Mumbai, Maharashtra, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Mumbai_03-2016_12_Haji_Ali_Dargah.jpg/960px-Mumbai_03-2016_12_Haji_Ali_Dargah.jpg",
+        "url": "https://en.wikipedia.org/wiki/Haji_Ali_Dargah"
+      }
+    ]
+  },
+  {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "places": [
+      {
+        "name": "Victoria Memorial",
+        "lat": 22.5449,
+        "lng": 88.3425,
+        "note": "Memorial-museum in West Bengal, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Victoria_Memorial_situated_in_Kolkata.jpg/960px-Victoria_Memorial_situated_in_Kolkata.jpg",
+        "url": "https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata"
+      },
+      {
+        "name": "Howrah Bridge",
+        "lat": 22.5851,
+        "lng": 88.3469,
+        "note": "Steel bridge in Kolkata, West Bengal, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Howrah_bridge_at_night.jpg/960px-Howrah_bridge_at_night.jpg",
+        "url": "https://en.wikipedia.org/wiki/Howrah_Bridge"
+      },
+      {
+        "name": "Indian Museum",
+        "lat": 22.55805556,
+        "lng": 88.35083333,
+        "note": "Museum in Kolkata, West Bengal, India, Asia",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Indian_Museum%2C_Courtyard%2C_Kolkata%2C_India.jpg/960px-Indian_Museum%2C_Courtyard%2C_Kolkata%2C_India.jpg",
+        "url": "https://en.wikipedia.org/wiki/Indian_Museum"
+      },
+      {
+        "name": "Dakshineswar Kali Temple",
+        "lat": 22.655,
+        "lng": 88.35777778,
+        "note": "Hindu Temple in Kolkata, West Bengal",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG/960px-Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG",
+        "url": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple"
+      },
+      {
+        "name": "Belur Math",
+        "lat": 22.6325,
+        "lng": 88.35638889,
+        "note": "Headquarters of the Ramakrishna Mission in West Bengal, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Belur_Math%2C_Howrah.jpg/960px-Belur_Math%2C_Howrah.jpg",
+        "url": "https://en.wikipedia.org/wiki/Belur_Math"
+      },
+      {
+        "name": "Marble Palace",
+        "lat": 22.582378,
+        "lng": 88.360143,
+        "note": "Building in West Bengal, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Marble_Palace-_Kolkata-_West_Bengal-_DSC_0006.jpg/960px-Marble_Palace-_Kolkata-_West_Bengal-_DSC_0006.jpg",
+        "url": "https://en.wikipedia.org/wiki/Marble_Palace_(Kolkata)"
+      }
+    ]
+  },
+  {
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "places": [
+      {
+        "name": "Jagannath Temple",
+        "lat": 23.31694444,
+        "lng": 85.28166667,
+        "note": "Hindu temple in Jharkhand, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/17th_century_Jagannath_temple_Ranchi_Jharkhand_-_9.jpg/960px-17th_century_Jagannath_temple_Ranchi_Jharkhand_-_9.jpg",
+        "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Ranchi"
+      },
+      {
+        "name": "Hundru Falls",
+        "lat": 23.45,
+        "lng": 85.65,
+        "note": "Waterfall on the Subarnarekha River in Jharkhand, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Hundru_Falls%2C_Jharkhand%2C_India_4.jpg/960px-Hundru_Falls%2C_Jharkhand%2C_India_4.jpg",
+        "url": "https://en.wikipedia.org/wiki/Hundru_Falls"
+      },
+      {
+        "name": "Dassam Falls",
+        "lat": 23.143358,
+        "lng": 85.466441,
+        "note": "Waterfalls in Ranchi, Jharkhand",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dassam_falls.jpg/960px-Dassam_falls.jpg",
+        "url": "https://en.wikipedia.org/wiki/Dassam_Falls"
+      },
+      {
+        "name": "Pahari Mandir",
+        "lat": 23.375,
+        "lng": 85.311,
+        "note": "Hindu temple in Jharkhand, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pahari_Mandir_-_Ranchi_Hill_9243.JPG/960px-Pahari_Mandir_-_Ranchi_Hill_9243.JPG",
+        "url": "https://en.wikipedia.org/wiki/Pahari_Mandir"
+      },
+      {
+        "name": "Patratu Dam",
+        "lat": 23.67,
+        "lng": 85.28,
+        "note": "Census Town in Jharkhand, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Patratu_Valley_at_night.jpg/960px-Patratu_Valley_at_night.jpg",
+        "url": "https://en.wikipedia.org/wiki/Patratu"
+      }
+    ]
+  },
+  {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "places": [
+      {
+        "name": "Cubbon Park",
+        "lat": 12.975,
+        "lng": 77.59333333,
+        "note": "Neighbourhood in Bengaluru Urban, Karnataka, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Cubbon_Park_W.jpg/960px-Cubbon_Park_W.jpg",
+        "url": "https://en.wikipedia.org/wiki/Cubbon_Park"
+      },
+      {
+        "name": "Tipu Sultan's Summer Palace",
+        "lat": 12.95949444,
+        "lng": 77.57357222,
+        "note": "Building in Bangalore, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tippu_Sultan%27s_Summer_palace.jpg/960px-Tippu_Sultan%27s_Summer_palace.jpg",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan%27s_Summer_Palace"
+      },
+      {
+        "name": "ISKCON Temple Bangalore",
+        "lat": 13.00981,
+        "lng": 77.55109,
+        "note": "Radha Krishna Temple in Bengaluru, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/ISKCON_Bangalore_Temple.jpg/960px-ISKCON_Bangalore_Temple.jpg",
+        "url": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Bengaluru"
+      },
+      {
+        "name": "Vidhana Soudha",
+        "lat": 12.9796,
+        "lng": 77.5906,
+        "note": "Seat of legislature of Karnataka State",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Lighting_of_Vidhana_Soudha.jpg/960px-Lighting_of_Vidhana_Soudha.jpg",
+        "url": "https://en.wikipedia.org/wiki/Vidhana_Soudha"
+      }
+    ]
+  },
+  {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "places": [
+      {
+        "name": "Marina Beach",
+        "lat": 13.05418,
+        "lng": 80.28368,
+        "note": "Beach in Chennai, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Chennai_-_bird%27s-eye_view.jpg/960px-Chennai_-_bird%27s-eye_view.jpg",
+        "url": "https://en.wikipedia.org/wiki/Marina_Beach"
+      },
+      {
+        "name": "Kapaleeshwarar Temple",
+        "lat": 13.0337,
+        "lng": 80.2699,
+        "note": "Hindu temple in Tamil Nadu, India",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kapaleeswarar1.jpg",
+        "url": "https://en.wikipedia.org/wiki/Kapaleeshwarar_Temple"
+      },
+      {
+        "name": "Fort St. George",
+        "lat": 13.079722,
+        "lng": 80.286944,
+        "note": "Fort in Chennai, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Fort_St._George%2C_Chennai_2.jpg/960px-Fort_St._George%2C_Chennai_2.jpg",
+        "url": "https://en.wikipedia.org/wiki/Fort_St._George"
+      },
+      {
+        "name": "Government Museum",
+        "lat": 13.0711,
+        "lng": 80.2569,
+        "note": "Museum in Tamil Nadu, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Madras_museum_theatre_in_October_2007.jpg/960px-Madras_museum_theatre_in_October_2007.jpg",
+        "url": "https://en.wikipedia.org/wiki/Government_Museum,_Chennai"
+      },
+      {
+        "name": "Valluvar Kottam",
+        "lat": 13.05441111,
+        "lng": 80.24175,
+        "note": "Building in India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Valluvar_Kottam_Edit1.JPG/960px-Valluvar_Kottam_Edit1.JPG",
+        "url": "https://en.wikipedia.org/wiki/Valluvar_Kottam"
+      }
+    ]
+  },
+  {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "places": [
+      {
+        "name": "Charminar",
+        "lat": 17.36163,
+        "lng": 78.47467,
+        "note": "Monument in India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Charminar_Hyderabad_1.jpg/960px-Charminar_Hyderabad_1.jpg",
+        "url": "https://en.wikipedia.org/wiki/Charminar"
+      },
+      {
+        "name": "Golconda Fort",
+        "lat": 17.38305556,
+        "lng": 78.40111111,
+        "note": "11th-century citadel in Telangana, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Golconda_Fort_005.jpg/960px-Golconda_Fort_005.jpg",
+        "url": "https://en.wikipedia.org/wiki/Golconda"
+      },
+      {
+        "name": "Chowmahalla Palace",
+        "lat": 17.358247,
+        "lng": 78.471701,
+        "note": "Royal palace in Telangana, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chowmahalla_Palace_01.jpg/960px-Chowmahalla_Palace_01.jpg",
+        "url": "https://en.wikipedia.org/wiki/Chowmahalla_Palace"
+      },
+      {
+        "name": "Salar Jung Museum",
+        "lat": 17.371426,
+        "lng": 78.480347,
+        "note": "Art Museum in Hyderabad, Telangana, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Salar_Jung_Museum%2C_Hyderabad%2C_India.jpg/960px-Salar_Jung_Museum%2C_Hyderabad%2C_India.jpg",
+        "url": "https://en.wikipedia.org/wiki/Salar_Jung_Museum"
+      },
+      {
+        "name": "Hussain Sagar",
+        "lat": 17.42477,
+        "lng": 78.47332,
+        "note": "Heart-shaped lake in Hyderabad, Telangana, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Aerial_view_of_Hussain_Sagar_from_Bansalipet.jpg/960px-Aerial_view_of_Hussain_Sagar_from_Bansalipet.jpg",
+        "url": "https://en.wikipedia.org/wiki/Hussain_Sagar"
+      },
+      {
+        "name": "Qutb Shahi Tombs",
+        "lat": 17.395,
+        "lng": 78.396,
+        "note": "Historical Islamic tomb in Hyderabad, Telangana, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Qutb_Shahi_Tomb_5.jpg/960px-Qutb_Shahi_Tomb_5.jpg",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_tombs"
+      }
+    ]
+  },
+  {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "places": [
+      {
+        "name": "Bara Imambara",
+        "lat": 26.86916667,
+        "lng": 80.91277778,
+        "note": "Islamic congregation hall in Lucknow, Uttar Pradesh, India",
+        "url": "https://en.wikipedia.org/wiki/Bara_Imambara"
+      },
+      {
+        "name": "Rumi Darwaza",
+        "lat": 26.860556,
+        "lng": 80.915833,
+        "note": "Gateway in Lucknow, Uttar Pradesh, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Rumi_Darwaza_-_DSC2797-01.jpg/960px-Rumi_Darwaza_-_DSC2797-01.jpg",
+        "url": "https://en.wikipedia.org/wiki/Rumi_Darwaza"
+      },
+      {
+        "name": "Chota Imambara",
+        "lat": 26.873784,
+        "lng": 80.904409,
+        "note": "Monument in Lucknow, Uttar Pradesh, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Chhota_imambara_Lucknow.jpg/960px-Chhota_imambara_Lucknow.jpg",
+        "url": "https://en.wikipedia.org/wiki/Chota_Imambara"
+      },
+      {
+        "name": "The Residency",
+        "lat": 26.8618,
+        "lng": 80.9257,
+        "note": "Building in Lucknow, Uttar Pradesh",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Office_-_The_Residency_-_Lucknow_-_India.jpg/960px-Office_-_The_Residency_-_Lucknow_-_India.jpg",
+        "url": "https://en.wikipedia.org/wiki/The_Residency,_Lucknow"
+      },
+      {
+        "name": "Ambedkar Memorial Park",
+        "lat": 26.848882,
+        "lng": 80.977893,
+        "note": "Memorial in Uttar Pradesh, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Night_View_of_the_Ambedkar_Memorial_at_Lucknow.jpg/960px-Night_View_of_the_Ambedkar_Memorial_at_Lucknow.jpg",
+        "url": "https://en.wikipedia.org/wiki/Ambedkar_Memorial_Park"
+      }
+    ]
+  },
+  {
+    "city": "Patna",
+    "state": "Bihar",
+    "places": [
+      {
+        "name": "Golghar",
+        "lat": 25.6203374,
+        "lng": 85.1394483,
+        "note": "Large granary in Patna, Bihar, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Golghar_%E0%A5%AA.jpg/960px-Golghar_%E0%A5%AA.jpg",
+        "url": "https://en.wikipedia.org/wiki/Golghar"
+      },
+      {
+        "name": "Takht Sri Patna Sahib",
+        "lat": 25.59598256,
+        "lng": 85.23000152,
+        "note": "Sikh takht in Patna, Bihar, India)",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/TheJoyof350thAnniversary%40IncredibleIndia.jpg/960px-TheJoyof350thAnniversary%40IncredibleIndia.jpg",
+        "url": "https://en.wikipedia.org/wiki/Takht_Sri_Patna_Sahib"
+      },
+      {
+        "name": "Bihar Museum",
+        "lat": 25.6081,
+        "lng": 85.121,
+        "note": "Art, archaeology, and children's museum in Bihar, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bihar_Museum_Bailey_Road_02.jpg/960px-Bihar_Museum_Bailey_Road_02.jpg",
+        "url": "https://en.wikipedia.org/wiki/Bihar_Museum"
+      },
+      {
+        "name": "Mahavir Mandir",
+        "lat": 25.60388889,
+        "lng": 85.13638889,
+        "note": "Hindu temple in Patna, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mahavir_Mandir_from_Buddha_Smriti_Park.JPG/960px-Mahavir_Mandir_from_Buddha_Smriti_Park.JPG",
+        "url": "https://en.wikipedia.org/wiki/Mahavir_Mandir"
+      },
+      {
+        "name": "Agam Kuan",
+        "lat": 25.59805556,
+        "lng": 85.19666667,
+        "note": "Archaeological site in Bihar, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Agam_Kuan.jpg/960px-Agam_Kuan.jpg",
+        "url": "https://en.wikipedia.org/wiki/Agam_Kuan"
+      }
+    ]
+  },
+  {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "places": [
+      {
+        "name": "Shaniwar Wada",
+        "lat": 18.519075,
+        "lng": 73.85545,
+        "note": "Historical fortification in the city of Pune, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Front_view_of_Shaniwar_Wada_illuminated.jpg/960px-Front_view_of_Shaniwar_Wada_illuminated.jpg",
+        "url": "https://en.wikipedia.org/wiki/Shaniwar_Wada"
+      },
+      {
+        "name": "Aga Khan Palace",
+        "lat": 18.5523,
+        "lng": 73.9015,
+        "note": "Building in Pune, India, built 1892",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pune_Palace.jpg/960px-Pune_Palace.jpg",
+        "url": "https://en.wikipedia.org/wiki/Aga_Khan_Palace"
+      },
+      {
+        "name": "Sinhagad",
+        "lat": 18.36566389,
+        "lng": 73.75526944,
+        "note": "Hill Fort in Maharashtra, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sinhagad.jpg/960px-Sinhagad.jpg",
+        "url": "https://en.wikipedia.org/wiki/Sinhagad"
+      },
+      {
+        "name": "Dagadusheth Halwai Ganapati Temple",
+        "lat": 18.51638889,
+        "lng": 73.85611111,
+        "note": "Ganesha temple in Pune, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dagdusheth_Ganpati_Temple_Decorated_during_Ganesh_Chaturti_September_2012_%281%29.JPG/960px-Dagdusheth_Ganpati_Temple_Decorated_during_Ganesh_Chaturti_September_2012_%281%29.JPG",
+        "url": "https://en.wikipedia.org/wiki/Dagadusheth_Halwai_Ganapati_Temple"
+      },
+      {
+        "name": "Pataleshwar",
+        "lat": 18.527,
+        "lng": 73.84977778,
+        "note": "Hindu cave temple in Pune, Maharashtra, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pataleshwar_cave_temple.JPG/960px-Pataleshwar_cave_temple.JPG",
+        "url": "https://en.wikipedia.org/wiki/Pataleshwar_Caves"
+      },
+      {
+        "name": "Raja Dinkar Kelkar Museum",
+        "lat": 18.51083333,
+        "lng": 73.85444444,
+        "note": "Museum in Pune, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Building_of_Raja_Dinkar_Kelkar_Museum%2C_Pune.jpg/960px-Building_of_Raja_Dinkar_Kelkar_Museum%2C_Pune.jpg",
+        "url": "https://en.wikipedia.org/wiki/Raja_Dinkar_Kelkar_Museum"
+      }
+    ]
+  },
+  {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "places": [
+      {
+        "name": "Sidi Saiyyed Mosque",
+        "lat": 23.02694444,
+        "lng": 72.58111111,
+        "note": "Mosque in Ahmedabad, Gujarat, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sidi_Saiyyed_Mosque%2C_Ahmedabad.jpg/960px-Sidi_Saiyyed_Mosque%2C_Ahmedabad.jpg",
+        "url": "https://en.wikipedia.org/wiki/Sidi_Saiyyed_Mosque"
+      },
+      {
+        "name": "Kankaria Lake",
+        "lat": 23.006,
+        "lng": 72.6011,
+        "note": "Tourist place and lake in Ahmedabad, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kankaria_Carnival_2_Ahmedabad.JPG/960px-Kankaria_Carnival_2_Ahmedabad.JPG",
+        "url": "https://en.wikipedia.org/wiki/Kankaria_Lake"
+      },
+      {
+        "name": "Hutheesing Jain Temple",
+        "lat": 23.04108889,
+        "lng": 72.58961111,
+        "note": "Śvetāmbara Jain Temple in Gujarat, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sheth_Hutheesinh_Temple.jpg/960px-Sheth_Hutheesinh_Temple.jpg",
+        "url": "https://en.wikipedia.org/wiki/Hutheesing_Jain_Temple"
+      },
+      {
+        "name": "Jama Mosque",
+        "lat": 23.023822,
+        "lng": 72.587222,
+        "note": "Mosque in Ahmedabad, Gujarat, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jama_Masjid%2C_Ahmedabad_01.jpg/960px-Jama_Masjid%2C_Ahmedabad_01.jpg",
+        "url": "https://en.wikipedia.org/wiki/Jama_Mosque,_Ahmedabad"
+      }
+    ]
+  },
+  {
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "places": [
+      {
+        "name": "Taj Mahal",
+        "lat": 27.175,
+        "lng": 78.0419,
+        "note": "Marble mausoleum in Agra, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/960px-Taj_Mahal_%28Edited%29.jpeg",
+        "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+      },
+      {
+        "name": "Agra Fort",
+        "lat": 27.179542,
+        "lng": 78.021101,
+        "note": "Historical Mughal fort in India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Agra_Fort_2.jpg/960px-Agra_Fort_2.jpg",
+        "url": "https://en.wikipedia.org/wiki/Agra_Fort"
+      },
+      {
+        "name": "Fatehpur Sikri",
+        "lat": 27.091,
+        "lng": 77.661,
+        "note": "Town in Uttar Pradesh, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg/960px-Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg",
+        "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri"
+      },
+      {
+        "name": "Tomb of I'timād-ud-Daulah",
+        "lat": 27.1925,
+        "lng": 78.03194444,
+        "note": "Mughal monument in Agra, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/I%27tim%C4%81d-ud-Daulah%2C_Agra.jpg/960px-I%27tim%C4%81d-ud-Daulah%2C_Agra.jpg",
+        "url": "https://en.wikipedia.org/wiki/Itmad_Ud_Daulah"
+      },
+      {
+        "name": "Mehtab Bagh",
+        "lat": 27.17972222,
+        "lng": 78.04194444,
+        "note": "Charbagh garden in Agra, India, opposite the Taj Mahal",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mehtab_Bagh_facing_Taj_Mahal.JPG/960px-Mehtab_Bagh_facing_Taj_Mahal.JPG",
+        "url": "https://en.wikipedia.org/wiki/Mehtab_Bagh"
+      },
+      {
+        "name": "Tomb of Akbar the Great",
+        "lat": 27.22044,
+        "lng": 77.95031,
+        "note": "Tomb of the third Mughal Emperor",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Akbar%27s_Tomb_in_Sikandra_15.jpg/960px-Akbar%27s_Tomb_in_Sikandra_15.jpg",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_Akbar"
+      }
+    ]
+  },
+  {
+    "city": "Amritsar",
+    "state": "Punjab",
+    "places": [
+      {
+        "name": "Golden Temple",
+        "lat": 31.62,
+        "lng": 74.87638889,
+        "note": "Sikh religious site in Punjab, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/960px-The_Golden_Temple_of_Amrithsar_7.jpg",
+        "url": "https://en.wikipedia.org/wiki/Golden_Temple"
+      },
+      {
+        "name": "Jallianwala Bagh",
+        "lat": 31.620521,
+        "lng": 74.880565,
+        "note": "Garden and memorial in Punjab, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Jallianwala_Bagh%2C_Amritsar_01.jpg/960px-Jallianwala_Bagh%2C_Amritsar_01.jpg",
+        "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh"
+      },
+      {
+        "name": "Wagah",
+        "lat": 31.60472222,
+        "lng": 74.57305556,
+        "note": "Village in Punjab, Pakistan",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Wagah_border_ceremony2.jpg/960px-Wagah_border_ceremony2.jpg",
+        "url": "https://en.wikipedia.org/wiki/Wagah"
+      },
+      {
+        "name": "Durgiana Temple",
+        "lat": 31.64,
+        "lng": 74.86,
+        "note": "Hindu temple in Amritsar, Punjab, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Many_of_the_locals_we_had_spoken_to_were_delighted_that_the_Govt_has_sanctioned_funds_for_renovation_of_this_temple_%2838049489065%29.jpg/960px-Many_of_the_locals_we_had_spoken_to_were_delighted_that_the_Govt_has_sanctioned_funds_for_renovation_of_this_temple_%2838049489065%29.jpg",
+        "url": "https://en.wikipedia.org/wiki/Durgiana_Temple"
+      }
+    ]
+  },
+  {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "places": [
+      {
+        "name": "Amber Fort",
+        "lat": 26.9859,
+        "lng": 75.8507,
+        "note": "World Heritage Site in India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg/960px-20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg",
+        "url": "https://en.wikipedia.org/wiki/Amber_Fort"
+      },
+      {
+        "name": "Hawa Mahal",
+        "lat": 26.9239,
+        "lng": 75.8267,
+        "note": "Palace in Jaipur, Rajasthan, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/960px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+        "url": "https://en.wikipedia.org/wiki/Hawa_Mahal"
+      },
+      {
+        "name": "City Palace",
+        "lat": 26.9257,
+        "lng": 75.8236,
+        "note": "Building in Rajasthan, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg/960px-Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg",
+        "url": "https://en.wikipedia.org/wiki/City_Palace,_Jaipur"
+      },
+      {
+        "name": "Jantar Mantar",
+        "lat": 26.92472,
+        "lng": 75.82444,
+        "note": "UNESCO World Heritage Site in Jaipur",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Jantar_Mantar_at_Jaipur.jpg/960px-Jantar_Mantar_at_Jaipur.jpg",
+        "url": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+      },
+      {
+        "name": "Nahargarh Fort",
+        "lat": 26.937255,
+        "lng": 75.81549,
+        "note": "Historic military fortress in Rajasthan, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nahargarh_13.jpg/960px-Nahargarh_13.jpg",
+        "url": "https://en.wikipedia.org/wiki/Nahargarh_Fort"
+      },
+      {
+        "name": "Jal Mahal",
+        "lat": 26.9537,
+        "lng": 75.8463,
+        "note": "Palace in Jaipur, Rajasthan",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg/960px-Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg",
+        "url": "https://en.wikipedia.org/wiki/Jal_Mahal"
+      }
+    ]
+  },
+  {
+    "city": "Guwahati",
+    "state": "Assam",
+    "places": [
+      {
+        "name": "Kamakhya Temple",
+        "lat": 26.166426,
+        "lng": 91.705509,
+        "note": "Hindu Temple dedicated to mother goddess Kamakhya",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kamakhya_Temple_-_DEV_8829.jpg/960px-Kamakhya_Temple_-_DEV_8829.jpg",
+        "url": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+      },
+      {
+        "name": "Umananda Island",
+        "lat": 26.19638889,
+        "lng": 91.745,
+        "note": "River island in India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Umananda_Island%2C_Guwahati_%284%29.jpg/960px-Umananda_Island%2C_Guwahati_%284%29.jpg",
+        "url": "https://en.wikipedia.org/wiki/Umananda_Island"
+      },
+      {
+        "name": "Basistha Temple",
+        "lat": 26.095,
+        "lng": 91.78444444,
+        "note": "Hindu temple in Assam",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Basistha_temple.jpg/960px-Basistha_temple.jpg",
+        "url": "https://en.wikipedia.org/wiki/Basistha_Temple"
+      },
+      {
+        "name": "Deepor Beel",
+        "lat": 26.13,
+        "lng": 91.66,
+        "note": "Permanent fresh water lake in Assam",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Deepor_beel.jpg/960px-Deepor_beel.jpg",
+        "url": "https://en.wikipedia.org/wiki/Dipor_Bil"
+      }
+    ]
+  },
+  {
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "places": [
+      {
+        "name": "Lingaraj Temple",
+        "lat": 20.23833333,
+        "lng": 85.83361111,
+        "note": "Hindu temple in Odisha, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Lingaraj_Temple_%2C_Bhubaneswar.jpg/960px-Lingaraj_Temple_%2C_Bhubaneswar.jpg",
+        "url": "https://en.wikipedia.org/wiki/Lingaraja_Temple"
+      },
+      {
+        "name": "Udayagiri and Khandagiri Caves",
+        "lat": 20.2628312,
+        "lng": 85.7860297,
+        "note": "Ancient caves in India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Khandagari_and_Udaygiri_featured_image.jpg/960px-Khandagari_and_Udaygiri_featured_image.jpg",
+        "url": "https://en.wikipedia.org/wiki/Udayagiri_and_Khandagiri_caves"
+      },
+      {
+        "name": "Mukteshvara Temple",
+        "lat": 20.2427,
+        "lng": 85.84039167,
+        "note": "10th-century Hindu temple in Bhubaneshwar, Odisha, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Muktesvar_Temple.jpg/960px-Muktesvar_Temple.jpg",
+        "url": "https://en.wikipedia.org/wiki/Mukteshvara_Temple,_Bhubaneswar"
+      },
+      {
+        "name": "Rajarani Temple",
+        "lat": 20.24344444,
+        "lng": 85.84352222,
+        "note": "11th-century Hindu temple in Odisha, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Rajarani_Temple_2.jpg/960px-Rajarani_Temple_2.jpg",
+        "url": "https://en.wikipedia.org/wiki/Rajarani_Temple"
+      },
+      {
+        "name": "Dhauli",
+        "lat": 20.19237222,
+        "lng": 85.83948889,
+        "note": "Hill of Odisha, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/ShantiSthupa_Dhauli.jpg/960px-ShantiSthupa_Dhauli.jpg",
+        "url": "https://en.wikipedia.org/wiki/Dhauli"
+      },
+      {
+        "name": "Nandankanan Zoological Park",
+        "lat": 20.399965,
+        "lng": 85.814703,
+        "note": "Zoo and botanical garden in Odisha, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nandankanan%2C_Bhubaneswar%2C_Odisha.jpg/960px-Nandankanan%2C_Bhubaneswar%2C_Odisha.jpg",
+        "url": "https://en.wikipedia.org/wiki/Nandankanan_Zoological_Park"
+      }
+    ]
+  },
+  {
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "places": [
+      {
+        "name": "Taj-ul-Masajid",
+        "lat": 23.263,
+        "lng": 77.393,
+        "note": "Mosque in Bhopal, Madhya Pradesh, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Taj-ul-Masjid%2C_Bhopal%2C_India.jpg/960px-Taj-ul-Masjid%2C_Bhopal%2C_India.jpg",
+        "url": "https://en.wikipedia.org/wiki/Taj-ul-Masajid"
+      },
+      {
+        "name": "Upper Lake",
+        "lat": 23.25,
+        "lng": 77.34,
+        "note": "Lake in Madhya Pradesh, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Upper_Lake%2C_Bhopal%2C_M.P.jpg/960px-Upper_Lake%2C_Bhopal%2C_M.P.jpg",
+        "url": "https://en.wikipedia.org/wiki/Bhojtal"
+      },
+      {
+        "name": "Van Vihar National Park",
+        "lat": 23.23,
+        "lng": 77.36638889,
+        "note": "National park in Madhya Pradesh, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Alligator_at_Van_Vihar_National_Park.jpg/960px-Alligator_at_Van_Vihar_National_Park.jpg",
+        "url": "https://en.wikipedia.org/wiki/Van_Vihar_National_Park"
+      },
+      {
+        "name": "Bharat Bhavan",
+        "lat": 23.247,
+        "lng": 77.3923,
+        "note": "Autonomous multi-arts complex and museum in Bhopal, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bharat_Bhavan_Bhopal.JPG/960px-Bharat_Bhavan_Bhopal.JPG",
+        "url": "https://en.wikipedia.org/wiki/Bharat_Bhavan"
+      },
+      {
+        "name": "Sanchi",
+        "lat": 23.479223,
+        "lng": 77.739683,
+        "note": "Buddhist complex in Madhya Pradesh, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG/960px-East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG",
+        "url": "https://en.wikipedia.org/wiki/Sanchi_Stupa"
+      }
+    ]
+  },
+  {
+    "city": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "places": [
+      {
+        "name": "Dal Lake",
+        "lat": 34.12,
+        "lng": 74.87,
+        "note": "Lake in Srinagar, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Dal_Lake_Hazratbal_Srinagar.jpg/960px-Dal_Lake_Hazratbal_Srinagar.jpg",
+        "url": "https://en.wikipedia.org/wiki/Dal_Lake"
+      },
+      {
+        "name": "Shalimar Bagh",
+        "lat": 34.14235556,
+        "lng": 74.86291111,
+        "note": "Mughal garden at Dal Lake, Srinagar, Jammu and Kashmir",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Shalimar_Bagh_1.jpg/960px-Shalimar_Bagh_1.jpg",
+        "url": "https://en.wikipedia.org/wiki/Shalimar_Bagh,_Srinagar"
+      },
+      {
+        "name": "Nishat Bagh",
+        "lat": 34.125,
+        "lng": 74.881,
+        "note": "Terraced Mughal garden near Dal Lake, in Srinagar, Indian-administered Kashmir",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nishat_Bagh.JPG/960px-Nishat_Bagh.JPG",
+        "url": "https://en.wikipedia.org/wiki/Nishat_Bagh"
+      },
+      {
+        "name": "Shankaracharya Temple",
+        "lat": 34.07888889,
+        "lng": 74.84361111,
+        "note": "Hindu temple in Srinagar, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Ancient_Shankaracharya_Temple_%28Srinagar%2C_Jammu_and_Kashmir%29_%28cropped%29.jpg/960px-The_Ancient_Shankaracharya_Temple_%28Srinagar%2C_Jammu_and_Kashmir%29_%28cropped%29.jpg",
+        "url": "https://en.wikipedia.org/wiki/Shankaracharya_Temple"
+      },
+      {
+        "name": "Hazratbal Shrine",
+        "lat": 34.12916667,
+        "lng": 74.84222222,
+        "note": "Muslim shrine in Srinagar, Jammu and Kashmir, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HAZRATBAL_SHRINE_01.JPG/960px-HAZRATBAL_SHRINE_01.JPG",
+        "url": "https://en.wikipedia.org/wiki/Hazratbal_Shrine"
+      },
+      {
+        "name": "Pari Mahal",
+        "lat": 34.08098,
+        "lng": 74.87714,
+        "note": "Mughal garden in Srinagar, India",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/A_view_of_Pari_Mahal_Jammu_and_Kashmir_India.jpg/960px-A_view_of_Pari_Mahal_Jammu_and_Kashmir_India.jpg",
+        "url": "https://en.wikipedia.org/wiki/Pari_Mahal"
+      }
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "name": "trippilot",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:api": "node scripts/dev-api.js",
+    "db:push": "prisma db push --schema backend/prisma/schema.prisma",
+    "db:studio": "prisma studio --schema backend/prisma/schema.prisma",
+    "demo:watch": "node backend/src/demo/watch-demo.js",
+    "eval": "node tests/eval/eval.js",
+    "eval:live": "node tests/eval/eval-live.js",
+    "test": "vitest run",
+    "build": "npm run build --workspace @trippilot/shared && npm run build --workspace @trippilot/backend && npm run build --workspace @trippilot/frontend",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test && npm run build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky",
+    "dev:web": "npm run dev --workspace @trippilot/frontend",
+    "dev:mock": "VITE_DEMO_MODE=1 npm run dev --workspace @trippilot/frontend",
+    "db:seed": "prisma db seed --schema backend/prisma/schema.prisma",
+    "seed:demo": "node scripts/seed-demo.js",
+    "demo:n8n": "sh scripts/demo-n8n.sh"
+  },
+  "prisma": {
+    "seed": "node backend/prisma/seed.js"
+  },
+  "lint-staged": {
+    "*.{js,jsx,mjs}": [
+      "prettier --write",
+      "eslint --fix"
+    ],
+    "*.{json,md,yml,yaml,css}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@eslint/js": "^9.39.1",
+    "@playwright/test": "^1.65.1",
+    "@vitejs/plugin-react": "^5.0.4",
+    "eslint": "^9.39.1",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.4.0",
+    "husky": "^9.1.7",
+    "jsdom": "^26.1.0",
+    "lint-staged": "^16.2.6",
+    "playwright": "^1.65.1",
+    "prettier": "^3.6.2",
+    "prisma": "^6.19.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^8.3.8",
+    "vitest": "^4.0.8"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3"
+  }
+}

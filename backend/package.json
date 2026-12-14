@@ -1,0 +1,35 @@
+{
+  "name": "@trippilot/backend",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/server.js",
+    "build": "node --check src/index.js && node --check src/config.js && node --check src/logger.js",
+    "db:seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/helmet": "^13.2.0",
+    "@fastify/multipart": "^10.1.9",
+    "@fastify/rate-limit": "^11.3.0",
+    "@langchain/core": "^1.4.2",
+    "@langchain/google": "^0.2.17",
+    "@langchain/langgraph": "^1.7.5",
+    "@prisma/client": "^6.19.3",
+    "@trippilot/shared": "*",
+    "bullmq": "^6.7.8",
+    "dotenv": "^17.2.3",
+    "fastify": "^5.12.8",
+    "ioredis": "^5.11.1",
+    "pino": "^10.1.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  }
+}

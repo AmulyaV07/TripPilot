@@ -1,0 +1,236 @@
+{
+  "id": "TripPilotJaipur01",
+  "name": "TripPilot \u2022 Plan by city name",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "fda12a71-c1dc-543f-a4ea-a783a191c4b1",
+      "name": "Run Jaipur demo",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Manual execution uses the Jaipur example. The webhook supplies its own trip.\nconst date = (offset) => new Date(Date.now() + offset * 86400000).toISOString().slice(0, 10);\nconst input = Object.hasOwn($json, \"body\") ? $json.body : {\n  origin: \"New Delhi, India\",\n  destination: \"Jaipur, Rajasthan, India\",\n  departureDate: date(3),\n  returnDate: date(6),\n  travelers: 2,\n  budget: 30000,\n  preferredModes: [\"train\"],\n};\nconst city = (value) => typeof value === \"string\" ? { city: value } : { city: value?.city, country: value?.country };\nreturn [{\n  apiBase: \"http://host.docker.internal:3000\",\n  trip: {\n    origin: city(input?.origin),\n    destination: city(input?.destination),\n    departureDate: input?.departureDate,\n    returnDate: input?.returnDate,\n    travelers: input?.travelers,\n    budget: input?.budget,\n    preferredModes: input?.preferredModes,\n  },\n}];"
+      },
+      "id": "6cb2df19-542b-5353-a134-58bb87213179",
+      "name": "Prepare trip inputs",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [220, 110]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.apiBase + '/api/trips' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.trip) }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "responseFormat": "json",
+              "neverError": true
+            }
+          },
+          "timeout": 10000
+        }
+      },
+      "id": "a1bf53ba-b1aa-5e79-b1e2-5f2d03f218cb",
+      "name": "Start TripPilot run",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 110]
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Prepare trip inputs').first().json.apiBase + '/api/trips/' + $json.body.runId + '/events' }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Cookie",
+              "value": "={{ [].concat($json.headers['set-cookie'] || []).map(value => value.split(';')[0]).join('; ') }}"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "stream"
+            }
+          },
+          "timeout": 120000
+        }
+      },
+      "id": "9a48c0f9-e90f-58c2-a09e-62abaa6614a5",
+      "name": "Read run event stream",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [880, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "if (typeof $json.stream !== \"string\") {\n  return [{ status: \"failed\", httpStatus: $json.statusCode, failure: $json.body }];\n}\nconst events = $json.stream.split(\"\\n\\n\").flatMap((frame) => {\n  const data = frame.split(\"\\n\").find((line) => line.startsWith(\"data: \"));\n  return data ? [JSON.parse(data.slice(6))] : [];\n});\nconst done = events.findLast((event) => event.type === \"done\");\nif (!done) return [{ status: \"failed\", httpStatus: 502, failure: { message: \"TripPilot stream closed before the run finished.\" } }];\nconst statusByCode = { AMBIGUOUS_LOCATION: 409, GEOCODING_UNAVAILABLE: 503, UPSTREAM_FAILURE: 502 };\nreturn [{\n  runId: done.runId,\n  status: done.status,\n  httpStatus: done.status === \"failed\" ? statusByCode[done.failure?.code] ?? 422 : 200,\n  ...(done.status === \"failed\" ? { failure: done.failure } : { plan: done.result.final }),\n  stages: events.filter((event) => event.type === \"stage.completed\"),\n}];"
+      },
+      "id": "fa93fd85-8210-55d5-b229-710edfdc3adb",
+      "name": "Read itinerary and agent trace",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1100, 110]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "trippilot-trip",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "de0bc87a-f4ae-5221-b0f5-953a2ae4968a",
+      "name": "Submit trip by city",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [0, 220],
+      "webhookId": "d562339c-ae28-4eb4-b9af-2d38b99eb448"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "accepted-status",
+              "leftValue": "={{ $json.statusCode }}",
+              "rightValue": 202,
+              "operator": {
+                "type": "number",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "ac66ac71-a87e-5a25-be21-81df420baf78",
+      "name": "Trip accepted?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [660, 110]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {
+          "responseCode": "={{ $json.httpStatus }}"
+        }
+      },
+      "id": "d0c6ae8a-043b-5132-89b4-78a10f43d6c9",
+      "name": "Return trip or location choices",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [1320, 110]
+    }
+  ],
+  "connections": {
+    "Run Jaipur demo": {
+      "main": [
+        [
+          {
+            "node": "Prepare trip inputs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Submit trip by city": {
+      "main": [
+        [
+          {
+            "node": "Prepare trip inputs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare trip inputs": {
+      "main": [
+        [
+          {
+            "node": "Start TripPilot run",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Start TripPilot run": {
+      "main": [
+        [
+          {
+            "node": "Trip accepted?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trip accepted?": {
+      "main": [
+        [
+          {
+            "node": "Read run event stream",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Read itinerary and agent trace",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read run event stream": {
+      "main": [
+        [
+          {
+            "node": "Read itinerary and agent trace",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read itinerary and agent trace": {
+      "main": [
+        [
+          {
+            "node": "Return trip or location choices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": false
+  },
+  "pinData": {}
+}

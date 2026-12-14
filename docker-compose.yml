@@ -1,0 +1,98 @@
+# docker-compose.yml
+# Purpose: one-command demo stack - API, web, Postgres and Redis - with no
+# external services and no secrets. Run with: docker compose up --build
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      NODE_ENV: production
+      DEMO_MODE: "1"
+      PORT: "3000"
+      HOST: 0.0.0.0
+      # Deliberately overrides any hosted DATABASE_URL in .env.
+      DATABASE_URL: postgresql://postgres:postgres@postgres:5432/trippilot
+      REDIS_URL: redis://redis:6379
+      SESSION_SECRET: trippilot-compose-visitor-secret
+      WEB_ORIGIN: http://localhost:5173
+      MEDIA_ROOT: /app/backend/storage/media
+      WATCH_SCHEDULER: "on"
+    ports:
+      - "127.0.0.1:${API_PORT:-3000}:3000"
+    volumes:
+      - trippilot-media:/app/backend/storage/media
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        VITE_DEMO_MODE: "0"
+        VITE_SITE_URL: http://localhost:5173
+    ports:
+      - "127.0.0.1:${WEB_PORT:-5173}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://127.0.0.1/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: trippilot
+    # 5433 by default so a local Postgres on 5432 does not collide.
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - trippilot-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d trippilot"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    # Redis is only used inside the compose network, so it publishes no host
+    # port. Uncomment to inspect it from the host:
+    # ports:
+    #   - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - trippilot-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  trippilot-postgres:
+  trippilot-redis:
+  trippilot-media:

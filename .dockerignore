@@ -1,0 +1,16 @@
+# .dockerignore
+# Purpose: keep the build context small and keep local secrets out of images.
+node_modules
+**/node_modules
+**/dist
+.git
+.github
+.env
+.env.*
+!.env.example
+test-results
+playwright-report
+*.pdf
+*.log
+backend/storage
+.DS_Store

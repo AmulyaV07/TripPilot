@@ -1,0 +1,1865 @@
+{
+  "delhi": [
+    {
+      "name": "Bed & Chaï Guesthouse",
+      "area": "South East",
+      "url": "http://www.bedandchai.com/",
+      "lat": 28.5483,
+      "lng": 77.2418,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Broadway",
+      "area": "Old Delhi",
+      "url": "http://www.hotelbroadwaydelhi.com/",
+      "lat": 28.6413,
+      "lng": 77.2374,
+      "tier": "budget"
+    },
+    {
+      "name": "Joey's Hostel",
+      "area": "East",
+      "url": "https://www.joeyshostel.com/joeys-hostel-delhi.html",
+      "lat": 28.629086,
+      "lng": 77.274552,
+      "tier": "budget"
+    },
+    {
+      "name": "Shantigriha Bed and Breakfast",
+      "area": "South",
+      "url": "http://shantigrihabnb.com/",
+      "lat": 28.5605,
+      "lng": 77.2084,
+      "tier": "mid"
+    },
+    {
+      "name": "NUO by jüSTa Greater Kailash",
+      "area": "South East",
+      "url": "https://www.nuohotels.in/",
+      "lat": 28.54844,
+      "lng": 77.23807,
+      "tier": "mid"
+    },
+    {
+      "name": "Park Plaza Delhi CBD Shahdara",
+      "area": "East",
+      "url": "https://www.radissonhotels.com/en-us/hotels/park-plaza-delhi-cbd-shahdara",
+      "lat": 28.65905,
+      "lng": 77.29809,
+      "tier": "mid"
+    },
+    {
+      "name": "The Grand",
+      "area": "South",
+      "url": "http://thegrandnewdelhi.com/",
+      "lat": 28.53892,
+      "lng": 77.15123,
+      "tier": "comfort"
+    },
+    {
+      "name": "Crowne Plaza New Delhi Okhla",
+      "area": "South East",
+      "url": "https://www.ihg.com/crowneplaza/hotels/us/en/new-delhi/ndeol/hoteldetail",
+      "lat": 28.52862,
+      "lng": 77.27203,
+      "tier": "comfort"
+    },
+    {
+      "name": "Haveli Dharampura",
+      "area": "Old Delhi",
+      "url": "http://www.havelidharampura.com",
+      "lat": 28.653305,
+      "lng": 77.232273,
+      "tier": "comfort"
+    }
+  ],
+  "mumbai": [
+    {
+      "name": "Best Western: The Emerald",
+      "area": "Western Suburbs",
+      "url": "http://www.theemerald.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Leafio",
+      "area": "Eastern Suburbs",
+      "url": "",
+      "lat": 19.10211,
+      "lng": 72.88611,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Ashray International",
+      "area": "North Central",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "The Beatle Hotel",
+      "area": "Eastern Suburbs",
+      "url": "http://www.beatlehotels.com/",
+      "lat": 19.121313,
+      "lng": 72.909782,
+      "tier": "mid"
+    },
+    {
+      "name": "Lotus Suites",
+      "area": "Western Suburbs",
+      "url": "http://www.lotussuites.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Grand Hotel",
+      "area": "Fort",
+      "url": "http://www.grandhotels.in/",
+      "lat": 18.93629,
+      "lng": 72.84069,
+      "tier": "mid"
+    },
+    {
+      "name": "Holiday Inn Mumbai International Airport",
+      "area": "Eastern Suburbs",
+      "url": "http://www.ihg.com/holidayinn/hotels/us/en/mumbai/bomap/hoteldetail",
+      "lat": 19.10312,
+      "lng": 72.88713,
+      "tier": "comfort"
+    },
+    {
+      "name": "Four Seasons",
+      "area": "North Central",
+      "url": "http://www.fourseasons.com/",
+      "lat": 18.99384,
+      "lng": 72.82037,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Resort",
+      "area": "North",
+      "url": "http://www.theresortmumbai.com",
+      "lat": 19.1734,
+      "lng": 72.79605,
+      "tier": "comfort"
+    }
+  ],
+  "kolkata": [
+    {
+      "name": "The Kolkata Hotel",
+      "area": "East",
+      "url": "https://www.oyorooms.com/107775",
+      "lat": 22.512431,
+      "lng": 88.393652,
+      "tier": "budget"
+    },
+    {
+      "name": "Astoria Hotel",
+      "area": "Esplanade",
+      "url": "http://www.astoria.in",
+      "lat": 22.55807,
+      "lng": 88.35428,
+      "tier": "budget"
+    },
+    {
+      "name": "Cornfield Retreat",
+      "area": "South",
+      "url": "https://www.kolkatahomestay.com",
+      "lat": 22.52195,
+      "lng": 88.36857,
+      "tier": "budget"
+    },
+    {
+      "name": "The LaLiT Great Eastern",
+      "area": "BBD Bagh",
+      "url": "https://www.thelalit.com/the-lalit-kolkata/",
+      "lat": 22.5684,
+      "lng": 88.3495,
+      "tier": "mid"
+    },
+    {
+      "name": "Alcove Guest House & Service Apartment",
+      "area": "East",
+      "url": "http://www.alcove.co.in/",
+      "lat": 22.5837,
+      "lng": 88.4255,
+      "tier": "mid"
+    },
+    {
+      "name": "Bawa Watson Spa'o'tel",
+      "area": "Esplanade",
+      "url": "http://www.walson.bawahotels.com/",
+      "lat": 22.5578,
+      "lng": 88.3538,
+      "tier": "mid"
+    },
+    {
+      "name": "Fairfield by Marriott Kolkata",
+      "area": "East",
+      "url": "https://www.marriott.com/en-us/hotels/ccufi-fairfield-kolkata/overview",
+      "lat": 22.57905,
+      "lng": 88.468475,
+      "tier": "comfort"
+    },
+    {
+      "name": "Calcutta Bungalow",
+      "area": "North",
+      "url": "https://www.calcuttabungalow.com/",
+      "lat": 22.59903,
+      "lng": 88.37639,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Astor",
+      "area": "Esplanade",
+      "url": "http://www.astorkolkata.com/",
+      "lat": 22.5459,
+      "lng": 88.35197,
+      "tier": "comfort"
+    }
+  ],
+  "ranchi": [
+    {
+      "name": "Green Acres",
+      "area": "Airport Road",
+      "url": "http://www.hotelgreenacres.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Radisson Blu Hotel Ranchi",
+      "area": "Main Road, Kadru Division(opposite Chambers of commerce), Ranchi",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-ranchi",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Anand Hotel",
+      "area": "Line Tank Road",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    }
+  ],
+  "bengaluru": [
+    {
+      "name": "Address 24 Inn",
+      "area": "North",
+      "url": "https://address24inn.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "FabHotel 29th Church's Inn",
+      "area": "East Central",
+      "url": "https://www.fabhotels.com/hotels-in-bangalore/fabhotel-29th-church-inn-mg-road.html",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Kamat Hotel",
+      "area": "South",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Chairman's Club & Resort",
+      "area": "North",
+      "url": "http://www.chairmansresort.com",
+      "lat": 13.0585,
+      "lng": 77.586,
+      "tier": "mid"
+    },
+    {
+      "name": "The Bouvice",
+      "area": "South",
+      "url": "http://www.bouvice.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Bloomrooms @ Indiranagar",
+      "area": "East",
+      "url": "https://staybloom.com/hotels/bengaluru/bloomrooms-indiranagar",
+      "lat": 12.9691,
+      "lng": 77.64143,
+      "tier": "mid"
+    },
+    {
+      "name": "Hilton Bengaluru Embassy Manyata Business Park",
+      "area": "North",
+      "url": "https://www.hilton.com/en/hotels/blrgshi-hilton-bengaluru-embassy-manyata-business-park/",
+      "lat": 13.042421,
+      "lng": 77.620765,
+      "tier": "comfort"
+    },
+    {
+      "name": "Hilton Bangalore Embassy GolfLinks",
+      "area": "East",
+      "url": "https://www.hilton.com/en/hotels/blrrehi-hilton-bangalore-embassy-golflinks/",
+      "lat": 12.948311,
+      "lng": 77.645488,
+      "tier": "comfort"
+    },
+    {
+      "name": "ITC Gardenia",
+      "area": "West Central",
+      "url": "https://www.itchotels.com/in/en/itcgardenia-bengaluru",
+      "lat": 12.96697,
+      "lng": 77.59556,
+      "tier": "comfort"
+    }
+  ],
+  "chennai": [
+    {
+      "name": "Hotel Chennai Gate",
+      "area": "North",
+      "url": "http://hotelchennaigate.com/",
+      "lat": 13.077264,
+      "lng": 80.261552,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Karpagam International",
+      "area": "Central",
+      "url": "http://www.hotelkarpagam.com/",
+      "lat": 13.032447,
+      "lng": 80.268393,
+      "tier": "budget"
+    },
+    {
+      "name": "Kanchi",
+      "area": "North",
+      "url": "http://www.hotelkanchi.com/",
+      "lat": 13.06425,
+      "lng": 80.257284,
+      "tier": "budget"
+    },
+    {
+      "name": "Victoria Hotel",
+      "area": "North",
+      "url": "http://www.empeehotels.com/victoria_home.htm",
+      "lat": 13.076933,
+      "lng": 80.262516,
+      "tier": "mid"
+    },
+    {
+      "name": "Clarion Hotel President",
+      "area": "Central",
+      "url": "http://clarionchennai.com/",
+      "lat": 13.043821,
+      "lng": 80.271139,
+      "tier": "mid"
+    },
+    {
+      "name": "Lemon Tree Hotel, Chennai",
+      "area": "South",
+      "url": "http://www.lemontreehotels.com/lemon-tree-hotel-chennai-51/home-chennai.aspx",
+      "lat": 13.011167,
+      "lng": 80.224624,
+      "tier": "mid"
+    },
+    {
+      "name": "Ambassador Pallava",
+      "area": "North",
+      "url": "https://www.ambassadorindia.com/pallava-chennai-hotel/",
+      "lat": 13.06718,
+      "lng": 80.258827,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Accord Metropolitan",
+      "area": "Central",
+      "url": "http://www.theaccordmetropolitan.com",
+      "lat": 13.046074,
+      "lng": 80.242577,
+      "tier": "comfort"
+    },
+    {
+      "name": "Aloft Chennai OMR - IT Expressway",
+      "area": "South",
+      "url": "https://www.marriott.com/hotels/travel/maaal-aloft-chennai-omr-it-expressway/",
+      "lat": 12.899642,
+      "lng": 80.228792,
+      "tier": "comfort"
+    }
+  ],
+  "hyderabad": [
+    {
+      "name": "Hotel Charminar",
+      "area": "Old City",
+      "url": "http://www.hotelcharminar.com/",
+      "lat": 17.3703,
+      "lng": 78.4773,
+      "tier": "budget"
+    },
+    {
+      "name": "Classic Lodge & Boarding",
+      "area": "Central",
+      "url": "http://classic-lodge.business.site/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Dwaraka Heritage",
+      "area": "North",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Amrutha Castle",
+      "area": "Central",
+      "url": "http://amruthacastle.com/",
+      "lat": 17.40782,
+      "lng": 78.46917,
+      "tier": "mid"
+    },
+    {
+      "name": "Lemon Tree Hotel",
+      "area": "West",
+      "url": "https://www.lemontreehotels.com/lemon-tree-hotel/hyderabad/gachibowli-hyderabad.aspx",
+      "lat": 17.422901,
+      "lng": 78.3307426,
+      "tier": "mid"
+    },
+    {
+      "name": "Grand Solitaire",
+      "area": "North",
+      "url": "http://www.grandsolitaire.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Falaknuma Palace",
+      "area": "Old City",
+      "url": "https://taj.tajhotels.com/en-in/taj-falaknuma-palace-hyderabad/",
+      "lat": 17.330955,
+      "lng": 78.467504,
+      "tier": "comfort"
+    },
+    {
+      "name": "Hampshire Plaza",
+      "area": "Central",
+      "url": "http://www.hampshireplaza.com",
+      "lat": 17.40515,
+      "lng": 78.46457,
+      "tier": "comfort"
+    },
+    {
+      "name": "Hyatt Hyderabad Gachibowli",
+      "area": "West",
+      "url": "https://hyderabad.hyatthotels.hyatt.com/",
+      "lat": 17.418196,
+      "lng": 78.342351,
+      "tier": "comfort"
+    }
+  ],
+  "lucknow": [
+    {
+      "name": "Lucknow Homestay",
+      "area": "110-D Mall Avenue",
+      "url": "http://lucknowhomestay.wordpress.com/",
+      "lat": 26.832061,
+      "lng": 80.949803,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Mansi Ganga",
+      "area": "Pandariba Road, pandariba Road Charbagh, Khalsa Hospital",
+      "url": "",
+      "lat": 26.834349,
+      "lng": 80.923043,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Moon Star",
+      "area": "City",
+      "url": "",
+      "lat": 26.8345,
+      "lng": 80.9203,
+      "tier": "budget"
+    },
+    {
+      "name": "Comfort Inn",
+      "area": "Vibhuti Khand, Gomti Nagar",
+      "url": "http://www.comfortinnlucknow.com/",
+      "lat": 26.865276,
+      "lng": 80.996684,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Gemini Continental",
+      "area": "Rani Laxmi Bai Marg, Kaiserbagh Officer's Colony",
+      "url": "http://www.geminicontinental.com/",
+      "lat": 26.852632,
+      "lng": 80.936183,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Mandakini Saket Regency",
+      "area": "92/3-A, Old R.T.O. Compound, Gautam Budh Marg (Latouche Road)",
+      "url": "http://www.kukrejagrouphotels.com/hotel-mandakini-saket-regency.html",
+      "lat": 26.838197,
+      "lng": 80.935078,
+      "tier": "mid"
+    },
+    {
+      "name": "Clarks Avadh",
+      "area": "Parivartan Chowk, Mahatma Gandhi Marg",
+      "url": "http://www.hotelclarks.com/clarks-avadhlucknow/contactus.php",
+      "lat": 26.856696,
+      "lng": 80.935035,
+      "tier": "comfort"
+    },
+    {
+      "name": "Dayal Paradise",
+      "area": "Vipul Khand 5, Gomti Nagar",
+      "url": "http://www.dayalparadise.com",
+      "lat": 26.842596,
+      "lng": 80.990737,
+      "tier": "comfort"
+    },
+    {
+      "name": "Renaissance Lucknow Hotel",
+      "area": "Vipin Khand, Gomti Nagar",
+      "url": "https://www.marriott.com/hotels/travel/lkobr-renaissance-lucknow-hotel",
+      "lat": 26.853044,
+      "lng": 80.972563,
+      "tier": "comfort"
+    }
+  ],
+  "patna": [
+    {
+      "name": "Lemon Tree Premier",
+      "area": "876, Exhibition Road",
+      "url": "https://www.lemontreehotels.com/lemon-tree-premier/patna/hotel-patna.aspx",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Patliputra Exotica",
+      "area": "Exhibition Road, Patna",
+      "url": "http://www.patliputraexotica.com/",
+      "lat": 25.611708,
+      "lng": 85.142805,
+      "tier": "comfort"
+    }
+  ],
+  "pune": [
+    {
+      "name": "Sumangal Youth Hostel",
+      "area": "South",
+      "url": "http://www.youthhostelpune.com",
+      "lat": 18.433446,
+      "lng": 73.846449,
+      "tier": "budget"
+    },
+    {
+      "name": "Backpackers Hive",
+      "area": "East",
+      "url": "http://backpackershive.com/",
+      "lat": 18.54105,
+      "lng": 73.89097,
+      "tier": "budget"
+    },
+    {
+      "name": "Suyash Lodge",
+      "area": "Central",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Deccan Rendezvous",
+      "area": "Central",
+      "url": "http://www.deccanrendezvous.com/",
+      "lat": 18.523439,
+      "lng": 73.843667,
+      "tier": "mid"
+    },
+    {
+      "name": "Alcove Service Apartments",
+      "area": "North",
+      "url": "http://www.alcove.co.in/",
+      "lat": 18.559846,
+      "lng": 73.956421,
+      "tier": "mid"
+    },
+    {
+      "name": "Holiday Inn Pune Hinjewadi",
+      "area": "West",
+      "url": "http://www.ihg.com/holidayinn/hotels/us/en/pune/pnqhj/hoteldetail",
+      "lat": 18.580988,
+      "lng": 73.760473,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Ashirwad",
+      "area": "Central",
+      "url": "http://hotelashirwad.com/",
+      "lat": 18.528594,
+      "lng": 73.873085,
+      "tier": "comfort"
+    },
+    {
+      "name": "Courtyard by Marriott Pune Hinjewadi",
+      "area": "North",
+      "url": "https://www.marriott.com/hotels/travel/pnqph-courtyard-pune-hinjewadi/",
+      "lat": 18.59159,
+      "lng": 73.74685,
+      "tier": "comfort"
+    },
+    {
+      "name": "Corporate Stay",
+      "area": "West",
+      "url": "http://www.corporatestay.co.in/",
+      "lat": 18.562706,
+      "lng": 73.779999,
+      "tier": "comfort"
+    }
+  ],
+  "ahmedabad": [
+    {
+      "name": "Ginger Hotel",
+      "area": "New West Zone",
+      "url": "http://www.gingerhotels.com/ahmedabad/hotel_profile.aspx",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Holiday Inn Express",
+      "area": "New West Zone",
+      "url": "",
+      "lat": 23.0116,
+      "lng": 72.5106,
+      "tier": "budget"
+    },
+    {
+      "name": "Formule1 Hotel",
+      "area": "New West Zone",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "House of MG",
+      "area": "Central Zone",
+      "url": "http://www.houseofmg.com/",
+      "lat": 23.027662,
+      "lng": 72.58123,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Comfort Inn President",
+      "area": "West Zone",
+      "url": "http://www.comfortinnpresident.com/",
+      "lat": 23.035402,
+      "lng": 72.56011,
+      "tier": "mid"
+    },
+    {
+      "name": "Comfort Inn Sunset",
+      "area": "North Zone",
+      "url": "https://www.cisunset.net/",
+      "lat": 23.0813,
+      "lng": 72.617,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Inder Residency",
+      "area": "West Zone",
+      "url": "http://www.inderresidency.com/",
+      "lat": 23.022053,
+      "lng": 72.567487,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Grand Bhagwati",
+      "area": "New West Zone",
+      "url": "http://www.thegrandbhagwati.com/ahmedabad",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "Radisson Blu Hotel Ahmedabad",
+      "area": "West Zone",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-ahmedabad",
+      "lat": 23.023275,
+      "lng": 72.557036,
+      "tier": "comfort"
+    }
+  ],
+  "agra": [
+    {
+      "name": "Col Lamba Indian Home Stay",
+      "area": "Taj Mahal",
+      "url": "http://www.agra-indianhomestay.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Dayal Lodge",
+      "area": "City and Fort",
+      "url": "http://www.dayal.co.in/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Friends Paying Guest House",
+      "area": "Taj Mahal",
+      "url": "http://www.friendspayingguesthouse.com/",
+      "lat": 27.163552,
+      "lng": 78.053602,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Mandakini Villas",
+      "area": "Taj Mahal",
+      "url": "http://mandakini-villas-agra.hotels-agra.com/en/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Clarks Shiraz",
+      "area": "City and Fort",
+      "url": "http://www.hotelclarksshiraz.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Priya",
+      "area": "Taj Mahal",
+      "url": "https://www.facebook.com/hotelpriyaagra/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Courtyard by Marriott Agra",
+      "area": "Taj Mahal",
+      "url": "https://www.marriott.com/hotels/travel/agrcy-courtyard-agra",
+      "lat": 27.1565,
+      "lng": 78.05975,
+      "tier": "comfort"
+    },
+    {
+      "name": "Fairfield by Marriott Agra",
+      "area": "City and Fort",
+      "url": "https://www.marriott.com/hotels/travel/agrfi-fairfield-agra",
+      "lat": 27.20102,
+      "lng": 78.00885,
+      "tier": "comfort"
+    },
+    {
+      "name": "ITC Mughal",
+      "area": "Taj Mahal",
+      "url": "https://www.itchotels.com/in/en/itcmughal-agra",
+      "lat": 27.1612,
+      "lng": 78.044,
+      "tier": "comfort"
+    }
+  ],
+  "amritsar": [
+    {
+      "name": "Tourist Guesthouse",
+      "area": "1355 GT Road",
+      "url": "http://www.touristguesthouse.com/",
+      "lat": 31.63356,
+      "lng": 74.87641,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Sita Niwas",
+      "area": "61, Sita Niwas Road",
+      "url": "http://www.hotelsitaniwas.com/",
+      "lat": 31.61998,
+      "lng": 74.88068,
+      "tier": "budget"
+    },
+    {
+      "name": "Golden Temple Dorm",
+      "area": "City",
+      "url": "",
+      "lat": 31.618871,
+      "lng": 74.8784285,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Sukhman International",
+      "area": "Queen's Road, Hotel Lane",
+      "url": "http://www.hotelamritsarsukhman.com/",
+      "lat": 31.6357,
+      "lng": 74.8728,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Veenus International",
+      "area": "3, Queens Road",
+      "url": "http://www.hotelveenus.in",
+      "lat": 31.6361,
+      "lng": 74.8739,
+      "tier": "mid"
+    },
+    {
+      "name": "Temple View",
+      "area": "Golden Temple Road, Atta Mandi, Katra Ahluwalia",
+      "url": "http://www.templeview.in",
+      "lat": 31.622,
+      "lng": 74.87687,
+      "tier": "mid"
+    },
+    {
+      "name": "Best Western Merrion",
+      "area": "District Shopping Complex, B-Block, Ranjit Avenue",
+      "url": "https://www.bestwestern.com/en_US/hotels/discover-best-western/brands/best-western.html",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "Country Inn & Suites by Radisson, Amritsar, Queens Road",
+      "area": "Queens Road, Amritsar-143001 Punjab",
+      "url": "https://www.radissonhotels.com/en-us/hotels/country-inn-amritsar",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "Green Acres Haveli",
+      "area": "Green Acres lies right off the main airport (Ajnala) road, between the Amritsar ",
+      "url": "http://www.GreenAcresHaveli.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    }
+  ],
+  "jaipur": [
+    {
+      "name": "Atithi Guest House",
+      "area": "1 Park House Scheme",
+      "url": "http://www.atithijaipur.com/",
+      "lat": 26.9202,
+      "lng": 75.7976,
+      "tier": "budget"
+    },
+    {
+      "name": "Chit Chat Palace",
+      "area": "D-160 Kabir Marg, Bani Park",
+      "url": "http://www.chitchatrestaurantandguesthouse.com/",
+      "lat": 26.9255,
+      "lng": 75.7908,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Kalyan",
+      "area": "Hathroi Fort, Ajmer Rd",
+      "url": "https://www.hotelkalyan.com/",
+      "lat": 26.912416,
+      "lng": 75.787288,
+      "tier": "budget"
+    },
+    {
+      "name": "Anuraag Villa",
+      "area": "D-249, Near Collectorate Circle",
+      "url": "http://www.anuraagvilla.com/index.htm",
+      "lat": 26.9274,
+      "lng": 75.7892,
+      "tier": "mid"
+    },
+    {
+      "name": "Arya Niwas",
+      "area": "Sansar Chandra Rd",
+      "url": "http://www.hotelaryaniwas.com/",
+      "lat": 26.9217,
+      "lng": 75.8046,
+      "tier": "mid"
+    },
+    {
+      "name": "Colonel's Homestead Jaipur",
+      "area": "10 & 11 Cosmo Colony, Ram Marg, Amrapali Rd, Vaishali Nagar",
+      "url": "http://www.colonelsbnb.com",
+      "lat": 26.84444,
+      "lng": 75.74722,
+      "tier": "mid"
+    },
+    {
+      "name": "Fairfield by Marriott Jaipur",
+      "area": "Jai Singh Hwy, Bani Park",
+      "url": "https://www.marriott.com/hotels/travel/jaibp-fairfield-jaipur",
+      "lat": 26.9226,
+      "lng": 75.7941,
+      "tier": "comfort"
+    },
+    {
+      "name": "Fairfield by Marriott Jaipur Tonk Road",
+      "area": "Haldighati Gate, Sector 8/B, Tonk Rd",
+      "url": "https://www.marriott.com/hotels/travel/jaifi-fairfield-jaipur-tonk-road",
+      "lat": 26.80336,
+      "lng": 75.80949,
+      "tier": "comfort"
+    },
+    {
+      "name": "Four Points by Sheraton Jaipur, City Square",
+      "area": "City Square, Vasundhara Colony, Tonk Rd",
+      "url": "https://www.marriott.com/hotels/travel/jaifp-four-points-jaipur-city-square",
+      "lat": 26.864813,
+      "lng": 75.795884,
+      "tier": "comfort"
+    }
+  ],
+  "guwahati": [
+    {
+      "name": "Hotel Brahmaputra Madhukalya",
+      "area": "Panjabari Rd, Six Mile",
+      "url": "https://www.hotelbrahmaputramadhukalya.in/",
+      "lat": 26.1322,
+      "lng": 91.80993,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Biswanath",
+      "area": "M.E. Road, Paltan Bazar",
+      "url": "",
+      "lat": 26.17975,
+      "lng": 91.75263,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Brindavan",
+      "area": "Paltan Bazar, M E Rd",
+      "url": "",
+      "lat": 26.17945,
+      "lng": 91.75254,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Mahalaxmi Indo Myanmar",
+      "area": "G.S. Rd",
+      "url": "https://www.hotelmahalaxmi.com/",
+      "lat": 26.17835,
+      "lng": 91.75196,
+      "tier": "mid"
+    },
+    {
+      "name": "OYO Hotel Nova",
+      "area": "1, SS Rd, Kamarpatty, Fancy Bazaar",
+      "url": "http://www.novahotel.in/",
+      "lat": 26.18199,
+      "lng": 91.74095,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Rialto",
+      "area": "GNB Rd, Pan Bazaar",
+      "url": "https://hotelrialto.co.in/",
+      "lat": 26.18345,
+      "lng": 91.74541,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Dynasty",
+      "area": "S.S. Rd",
+      "url": "http://www.dynastyhotel.in",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "Hotel Nakshatra",
+      "area": "Beltola Tiniali",
+      "url": "https://www.hotelnakshatra.in/index.html",
+      "lat": 26.1222,
+      "lng": 91.79883,
+      "tier": "comfort"
+    },
+    {
+      "name": "Radisson Blu Hotel Guwahati",
+      "area": "National Highway 37, Gotanagar",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-guwahati",
+      "lat": 26.141517,
+      "lng": 91.675602,
+      "tier": "comfort"
+    }
+  ],
+  "bhubaneswar": [
+    {
+      "name": "Hotel Upasana",
+      "area": "Laxmi Sagar 1 Subhash Marg",
+      "url": "https://www.oyorooms.com/48783/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Bhubaneswar Railway Retiring Rooms",
+      "area": "Inside the Railway Station",
+      "url": "https://www.rr.irctctourism.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Swosti Grand",
+      "area": "103, Janpath",
+      "url": "https://www.swostihotels.com/swosti-grand",
+      "lat": 20.2697413,
+      "lng": 85.841736,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Hindusthan International",
+      "area": "City",
+      "url": "",
+      "lat": 20.27362,
+      "lng": 85.84546,
+      "tier": "comfort"
+    },
+    {
+      "name": "Fortune Park Sishmo Bhubaneswar",
+      "area": "City",
+      "url": "",
+      "lat": 20.259019,
+      "lng": 85.83958,
+      "tier": "comfort"
+    },
+    {
+      "name": "Mayfair Convention",
+      "area": "City",
+      "url": "",
+      "lat": 20.29958,
+      "lng": 85.81981,
+      "tier": "comfort"
+    }
+  ],
+  "bhopal": [
+    {
+      "name": "Hotel Arch Manor",
+      "area": "243 A, Zone 1 MP Nagar",
+      "url": "http://archmanor.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Ganpati",
+      "area": "256, Zone-2 M.P. Nagar",
+      "url": "http://www.hotelganpati.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Jehan Numa Palace",
+      "area": "157, Shamla Hill",
+      "url": "http://www.hoteljehanumapalace.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    }
+  ],
+  "srinagar": [
+    {
+      "name": "Hotel Sadaf-The Pearl",
+      "area": "45, Exchange Road, Regal Chowk, Srinagar",
+      "url": "http://www.hotelsadaf.in",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Swiss Hotel Kashmir",
+      "area": "172 Old Gagribal Road, Nehru Park",
+      "url": "http://www.swisshotelkashmir.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "United Continents Group",
+      "area": "Bishember Nagar, RIEC, near Ikhwan Hotel",
+      "url": "http://www.mykashmirhouseboats.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Grand Mumtaz",
+      "area": "11, Maulana Azad Road",
+      "url": "http://www.grandmumtaz.com/",
+      "lat": 34.076339,
+      "lng": 74.822027,
+      "tier": "comfort"
+    },
+    {
+      "name": "The LaLiT Grand Palace Srinagar",
+      "area": "Gupkar Road",
+      "url": "http://www.thelalit.com/the-lalit-srinagar/",
+      "lat": 34.080676,
+      "lng": 74.863588,
+      "tier": "comfort"
+    },
+    {
+      "name": "Fortune Resort Heevan",
+      "area": "City",
+      "url": "",
+      "lat": 34.13438,
+      "lng": 74.87689,
+      "tier": "comfort"
+    }
+  ],
+  "goa": [],
+  "udaipur": [
+    {
+      "name": "Gangaur Palace / Ashoka Haveli",
+      "area": "339 Gangaur Ghat Marg",
+      "url": "http://ashokahaveli.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Royal Dezire",
+      "area": "35, Nr. R.M.V.Circle, Inside Surjapole",
+      "url": "http://www.hotelroyaldezire.com/",
+      "lat": 24.578556,
+      "lng": 73.692567,
+      "tier": "budget"
+    },
+    {
+      "name": "Mewar Inn",
+      "area": "42 Residency Road",
+      "url": "http://www.hotelmewarinn.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Aashiya Haveli",
+      "area": "15,17-20, Lal Ghat",
+      "url": "http://www.aashiyahaveli.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Broadway",
+      "area": "Burman Chambers, UIT Bridge, Saheli Marg",
+      "url": "http://www.hotelbroadwayudaipur.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Chandra Niwas Homestay",
+      "area": "43/44 Shanti Niketan colony Bedla- Badgaon Link Road",
+      "url": "http://www.chandraniwas.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Bhairavgarh Resort",
+      "area": "Near Maharana Pratap Khel Gaon, Chitrakoot Nagar, Maharana Pratap Khel Gaov, Ahe",
+      "url": "http://www.bhairavgarh.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "Fateh Prakash Palace",
+      "area": "City Palace Complex",
+      "url": "http://www.hrhhotels.com/hotels/fateh_prakash_palace/",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Leela Palace Udaipur",
+      "area": "Lake Pichola",
+      "url": "https://www.theleela.com/en_us/hotels-in-udaipur/the-leela-palace-hotel-udaipur/",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    }
+  ],
+  "kochi": [
+    {
+      "name": "Tag und Nacht",
+      "area": "Old Kochi",
+      "url": "http://tagundnacht1.blogspot.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "YMCA Youth Centre",
+      "area": "Ernakulam",
+      "url": "http://www.ymcaernakulam.com/youth-center-kochi/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Vintage Inn",
+      "area": "Old Kochi",
+      "url": "http://www.vintageresorts.in",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Cherai Beach Resort",
+      "area": "Old Kochi",
+      "url": "http://www.cheraibeachresorts.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Abad Plaza",
+      "area": "Ernakulam",
+      "url": "http://abadhotels.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Bolgatty Palace",
+      "area": "Goshree",
+      "url": "http://www.bolgattypalacekochi.com/",
+      "lat": 9.98423,
+      "lng": 76.26708,
+      "tier": "mid"
+    },
+    {
+      "name": "Brunton Boatyard",
+      "area": "Old Kochi",
+      "url": "https://www.cghearth.com/brunton-boatyard",
+      "lat": 9.968553,
+      "lng": 76.24556,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Gateway Hotel Marine Drive Ernakulam",
+      "area": "Ernakulam",
+      "url": "http://thegatewayhotels.com",
+      "lat": 9.976514,
+      "lng": 76.27681,
+      "tier": "comfort"
+    },
+    {
+      "name": "Le Méridien Kochi",
+      "area": "Thrippunithura",
+      "url": "http://starwoodhotels.com/lemeridien/property/overview/index.html?propertyID=1827",
+      "lat": 9.934,
+      "lng": 76.31674,
+      "tier": "comfort"
+    }
+  ],
+  "varanasi": [
+    {
+      "name": "International Travellers' Hostel",
+      "area": "C-32/4, Vidyapeeth Road",
+      "url": "http://www.itravellershostel.com",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Ram Bhawan / Kautilya Society Residence",
+      "area": "D-20/21 Munshi Ghat",
+      "url": "http://www.kautilyasociety.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Stops Art Hostel",
+      "area": "B 20/47, A-2, Vijayanagaram Colony, Bhelupur",
+      "url": "http://www.stopshostels.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Bhadrakali Guest House",
+      "area": "Along the river, just off the main ghat",
+      "url": "https://www.facebook.com/BhadraKaliGuestHouse/timeline",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel River View",
+      "area": "K-20/133,134 Rajmandir Brahma Ghat",
+      "url": "https://hotelriverviewvaranasi.blogspot.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Kedar Guest House",
+      "area": "B-1/148-A-2-KH, Lodging Street, Dumraon Colony",
+      "url": "http://kedarguesthouse.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "A Palace on the River, Rashmi Guest House",
+      "area": "D, 16/28-A",
+      "url": "https://www.facebook.com/FaizanRGH/",
+      "lat": 25.308052,
+      "lng": 83.010997,
+      "tier": "comfort"
+    },
+    {
+      "name": "Hotel Surya",
+      "area": "S. 20/51 A-5 The Mall Road Nepali Kothi",
+      "url": "http://www.hotelsuryavns.com",
+      "lat": 25.339058,
+      "lng": 82.979819,
+      "tier": "comfort"
+    },
+    {
+      "name": "Radisson Hotel Varanasi",
+      "area": "The Mall, Cantonment",
+      "url": "http://www.radisson.com/varanasi-hotel-up-221002/indvaran",
+      "lat": 25.33858,
+      "lng": 82.980771,
+      "tier": "comfort"
+    }
+  ],
+  "chandigarh": [
+    {
+      "name": "Hotel Orange 35",
+      "area": "Sector 35-B",
+      "url": "http://www.orangehotel35.com",
+      "lat": 30.726674,
+      "lng": 76.767143,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Rajshree",
+      "area": "Industrial area-1",
+      "url": "http://www.hotelrajshree.in",
+      "lat": 30.702531,
+      "lng": 76.794272,
+      "tier": "mid"
+    },
+    {
+      "name": "Red Fox Hotel",
+      "area": "Plot No. 15, Industrial Area Phase I",
+      "url": "https://www.lemontreehotels.com/red-fox-hotel/chandigarh/hotels-chandigarh.aspx",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Taj Chandigarh",
+      "area": "Block No. 9, Sector 17-A",
+      "url": "http://www.tajhotels.com/business/taj%20chandigarh,chandigarh/default.htm",
+      "lat": 30.745482,
+      "lng": 76.785142,
+      "tier": "comfort"
+    },
+    {
+      "name": "Hyatt Regency Chandigarh",
+      "area": "178 Industrial and Business Park, Phase I",
+      "url": "https://chandigarh.regency.hyatt.com/",
+      "lat": 30.704539,
+      "lng": 76.800204,
+      "tier": "comfort"
+    },
+    {
+      "name": "Regenta Central Ashok Chandigarh",
+      "area": "on NH 21, Near Chandigarh Airport",
+      "url": "http://www.thechandigarhashok.com/",
+      "lat": 30.665395,
+      "lng": 76.815555,
+      "tier": "comfort"
+    }
+  ],
+  "shimla": [
+    {
+      "name": "Hotel White",
+      "area": "Lakkar Bazaar",
+      "url": "http://www.hotelwhitesimla.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Amar Palace",
+      "area": "City",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Mayur",
+      "area": "The Ridge",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "3 star hotel in shimla",
+      "area": "City",
+      "url": "https://mmhotels.in/shimla/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Clarke's Hotel",
+      "area": "The Mall",
+      "url": "http://www.clarkesshimla.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Woodville Palace",
+      "area": "Raj Bhavan Rd",
+      "url": "http://www.woodvillepalacehotel.com/",
+      "lat": 31.104605,
+      "lng": 77.173424,
+      "tier": "mid"
+    },
+    {
+      "name": "Chapslee Hotel",
+      "area": "Elysium Hill, Longwood Rd, Near, Lakkar Bazar",
+      "url": "https://www.facebook.com/Chapslee-Hotel-2046547148937312/",
+      "lat": 31.109054,
+      "lng": 77.179003,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Oberoi Cecil",
+      "area": "Chaura Maidan",
+      "url": "https://www.oberoihotels.com/hotels-in-shimla-cecil/",
+      "lat": 31.103163,
+      "lng": 77.154897,
+      "tier": "comfort"
+    },
+    {
+      "name": "Radisson Hotel Shimla",
+      "area": "Goodwood Estate",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-shimla",
+      "lat": 31.111454,
+      "lng": 77.177128,
+      "tier": "comfort"
+    }
+  ],
+  "dehradun": [
+    {
+      "name": "Hotel Doon Castle",
+      "area": "Patel Nagar, Niranjanpur",
+      "url": "http://www.hoteldooncastle.com",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Great Value",
+      "area": "74 C Rajpur Road",
+      "url": "http://www.greatvaluehotel.com",
+      "lat": 30.337,
+      "lng": 78.0571,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Ambassador",
+      "area": "Windlass Shopping Centre, Rajpur Road",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Best Western Madhuban",
+      "area": "97, Rajpur Road",
+      "url": "http://www.hotelmadhuban.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Great Value Hotel",
+      "area": "74C, Rajpur Road",
+      "url": "http://www.greatvaluehotel.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Softel Plaza",
+      "area": "NH-72 Mohabbewala, Saharanpur Road",
+      "url": "http://www.hotelsoftelplaza.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Vana Retreat",
+      "area": "Mussoorie Road",
+      "url": "http://www.vana.co.in/the-retreat/",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Manor House Hotels Rajpur Road",
+      "area": "599, Rajpur Road, Kishanpur",
+      "url": "https://www.themanorhousehotels.com/",
+      "lat": 30.372952,
+      "lng": 78.078916,
+      "tier": "comfort"
+    }
+  ],
+  "indore": [
+    {
+      "name": "Hotel Fortune Landmark",
+      "area": "City",
+      "url": "http://www.fortunehotels.in/hotel/Indore-Fortune_Landmark.aspx",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Sayaji Hotel",
+      "area": "H/1, Scheme No. 54, Vijay Nagar",
+      "url": "http://www.sayajihotels.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel President",
+      "area": "163, R.N.T. Marg",
+      "url": "http://www.hotelpresidentindore.com",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    }
+  ],
+  "nagpur": [
+    {
+      "name": "Radisson Blu Hotel Nagpur",
+      "area": "7 Wardha Rd",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-nagpur",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "OYO 16260 Hotel Sunny International",
+      "area": "7 Dhantoli, Warda Road",
+      "url": "https://www.oyorooms.com/4468-oyo-rooms-oyo-16260-hotel-sunny-international-nagpur/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Riviera Hotel",
+      "area": "Wardha Road",
+      "url": "https://www.swagstay.com/swagstay-hotel-riviera",
+      "lat": 21.093,
+      "lng": 79.068,
+      "tier": "mid"
+    }
+  ],
+  "raipur": [
+    {
+      "name": "Hotel Royale Ambience",
+      "area": "Shri Guru Gobind Singh Chowk, Fafadih, Station Rd",
+      "url": "http://www.hotelra.in",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Chidambara International",
+      "area": "City",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    }
+  ],
+  "visakhapatnam": [
+    {
+      "name": "Fortune Inn Sree Kanya",
+      "area": "34 & 35, Dwarakanagar, Diamond Park, Sree Kanya Rd",
+      "url": "https://www.itchotels.com/in/en/fortuneinnsreekanya-visakhapatnam",
+      "lat": 17.726683,
+      "lng": 83.302231,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Akshaya",
+      "area": "Station Rd",
+      "url": "https://akshayahotel.business.site/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Athidiinn",
+      "area": "D.No.9-1-47, New Resapuvanapalem",
+      "url": "https://athidihotels.chobs.in/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Four Points by Sheraton Visakhapatnam",
+      "area": "10-28-3, Waltair Main Road",
+      "url": "https://www.marriott.com/hotels/travel/vtzfp-four-points-visakhapatnam/",
+      "lat": 17.7206,
+      "lng": 83.31252,
+      "tier": "comfort"
+    },
+    {
+      "name": "Novotel Visakhapatnam Varun Beach",
+      "area": "Beach Road",
+      "url": "https://all.accor.com/hotel/7535/index.en.shtml",
+      "lat": 17.710655,
+      "lng": 83.315859,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Park Hotel",
+      "area": "Beach Rd",
+      "url": "http://www.theparkhotels.com",
+      "lat": 17.721364,
+      "lng": 83.336836,
+      "tier": "comfort"
+    }
+  ],
+  "thiruvananthapuram": [
+    {
+      "name": "Hotel Highland",
+      "area": "City",
+      "url": "http://www.highland-hotels.com",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Rams Guest House",
+      "area": "R Burma Road Kumarapuram Medical College P O",
+      "url": "http://www.ramsguesthouse.com",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Arya Nivas",
+      "area": "Aristo Junction, Thampanoor",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Best Western Classic Avenue",
+      "area": "T.C 25/1744 (1), Manjalikulam Road, Thampanoor, Trivandrum",
+      "url": "http://www.bestwesternindia.com/region-south-india/bwindia-trivandrum/best-western-classic-avenue-home.aspx",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Fortune Hotel The South Park",
+      "area": "MG Rd",
+      "url": "http://www.fortunehotels.in/hotel/Trivandrum-Fortune_Hotel_The_South_Park.aspx",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Chaitram",
+      "area": "City",
+      "url": "http://www.ktdc.com/Chaithram.htm",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Abad Harmonia",
+      "area": "Adimalathura Beach",
+      "url": "http://www.abadhotels.com/harmonia/index.html",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "Mascot Hotel",
+      "area": "Post Master General junction",
+      "url": "http://www.mascothotelthiruvananthapuram.com",
+      "lat": 8.5093,
+      "lng": 76.9499,
+      "tier": "comfort"
+    },
+    {
+      "name": "South Park",
+      "area": "City",
+      "url": "http://www.thesouthpark.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    }
+  ],
+  "mysuru": [
+    {
+      "name": "Hotel Komfort Suites",
+      "area": "NO. 66,66A, Vivekananda Road, Yadavagiri",
+      "url": "http://komfortsuites.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Hotel Roopa",
+      "area": "B.N. Road",
+      "url": "http://www.hotelroopa.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "budget"
+    },
+    {
+      "name": "Mysore Youth Hostel",
+      "area": "Hudco, 2nd Stage, Gangothri Layout, Saraswathipuram, Opp Maruti Temple, Gangothr",
+      "url": "",
+      "lat": 12.303344,
+      "lng": 76.6130883,
+      "tier": "budget"
+    },
+    {
+      "name": "Fortune JP Palace",
+      "area": "Abba Road Nazarbad",
+      "url": "http://www.fortunehotels.in/mysore-fortune-jp-palace.dh.11",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Dasaprakash Paradise",
+      "area": "No. 104, Vivekananda Road, Yadavagiri",
+      "url": "http://www.mysoredasaprakashgroup.com/paradise",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Palace Plaza",
+      "area": "2716, Sri Harsha Rd, Lashkar Mohalla, Mandi Mohalla",
+      "url": "http://www.hotelpalaceplaza.chobs.in/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Peridotinn",
+      "area": "City",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "Nalapad Residency",
+      "area": "Dr. Nelson Mandela Road, New Bannimantap",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Viceroy",
+      "area": "Sri Harsha Rd",
+      "url": "",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    }
+  ],
+  "surat": [
+    {
+      "name": "Budget Inn Bellevue",
+      "area": "Sumul Dairy Rd",
+      "url": "http://hotelbellevuesurat.com",
+      "lat": 21.209129,
+      "lng": 72.83752,
+      "tier": "mid"
+    },
+    {
+      "name": "Best Western Yuvraj",
+      "area": "Gulambaba Mill Compound",
+      "url": "http://www.bestwesternindia.com/region-west-india/bwindia-surat/best-western-yuvraj-home.aspx",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Ginger",
+      "area": "Behind Iscon mall",
+      "url": "http://www.gingerhotels.com/",
+      "lat": null,
+      "lng": null,
+      "tier": "mid"
+    },
+    {
+      "name": "Hotel Taj Gateway",
+      "area": "near Ambika Niketan Temple, Parle point",
+      "url": "https://gateway.tajhotels.com/en-in/athwalines-surat/",
+      "lat": 21.1751,
+      "lng": 72.7866,
+      "tier": "comfort"
+    },
+    {
+      "name": "Courtyard Marriott",
+      "area": "Earthspace, Hazira Rd, opposite ONGC",
+      "url": "https://www.marriott.com/hotels/travel/stvcy-courtyard-surat/",
+      "lat": null,
+      "lng": null,
+      "tier": "comfort"
+    },
+    {
+      "name": "The Grand Bhagwati",
+      "area": "City",
+      "url": "",
+      "lat": 21.13619,
+      "lng": 72.75073,
+      "tier": "comfort"
+    }
+  ]
+}
