@@ -5,6 +5,7 @@ import {
   useCallback,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from "react";
 import {
@@ -196,10 +197,7 @@ function SortableItineraryItem({
       >
         <GripVertical size={17} />
       </button>
-      <button
-        className="trip-stop-content"
-        onClick={() => place && onSelect(place.id)}
-      >
+      <button className="trip-stop-content" onClick={onSelect}>
         <span className="trip-stop-time">{itineraryTimeLabel(item)}</span>
         <span className="trip-stop-name">
           {transport ? (
@@ -242,10 +240,14 @@ function TripWorkspaceContent({ tripId }) {
   const [activeDay, setActiveDay] = useState(0);
   const [activePlaceId, setActivePlaceId] = useState(null);
   const [view, setView] = useState("map");
-  const [mapOpen, setMapOpen] = useState(false);
+  const [mapOpen, setMapOpen] = useState(true);
+  // Bumped on every click so the same place can be revisited after panning.
+  const [focusKey, setFocusKey] = useState(0);
+  const [unmapped, setUnmapped] = useState(null);
+  const mapPanel = useRef(null);
   const [mapScope, setMapScope] = useState("trip");
   const [eventsRequested, setEventsRequested] = useState(false);
-  const [mapLayers, setMapLayers] = useState("dark");
+  const [mapLayers, setMapLayers] = useState("street");
   const queryClient = useQueryClient();
   const entitiesQuery = useQuery({
     queryKey: ["trip-entities", tripId],
@@ -340,6 +342,19 @@ function TripWorkspaceContent({ tripId }) {
     },
     [dayByPlace, mapScope],
   );
+  const showOnMap = useCallback((id) => {
+    setUnmapped(null);
+    setActivePlaceId(id);
+    setMapOpen(true);
+    setFocusKey((key) => key + 1);
+    // On narrow screens the map sits in the other tab.
+    if (window.matchMedia?.("(max-width: 1000px)").matches) {
+      setView("places");
+      requestAnimationFrame(() =>
+        mapPanel.current?.scrollIntoView({ block: "start" }),
+      );
+    }
+  }, []);
   const budgetTotal = breakdown?.budget ?? trip?.budget ?? 0;
   const budgetUsed = breakdown?.total ?? itinerary?.estimatedTotal ?? 0;
   const sensors = useSensors(
@@ -608,6 +623,111 @@ function TripWorkspaceContent({ tripId }) {
           aria-label="Trip places"
         >
           <div className="trip-chat-scroll">
+            <div className="trip-map-panel" ref={mapPanel}>
+              <div className="trip-map-toolbar">
+                <Button
+                  variant="outline"
+                  aria-expanded={mapOpen}
+                  onClick={() => setMapOpen(!mapOpen)}
+                >
+                  <MapPin size={16} /> {mapOpen ? "Hide map" : "Show map"}
+                </Button>
+                {mapOpen ? (
+                  <Button
+                    variant="outline"
+                    onClick={() =>
+                      setMapLayers(
+                        mapLayers === "street" ? "satellite" : "street",
+                      )
+                    }
+                  >
+                    <Layers size={15} />{" "}
+                    {mapLayers === "street" ? "Satellite view" : "Street map"}
+                  </Button>
+                ) : null}
+              </div>
+              {mapOpen ? (
+                <>
+                  <div className="trip-map-controls">
+                    <div
+                      className="trip-map-scope"
+                      role="group"
+                      aria-label="Map stop filter"
+                    >
+                      <Button
+                        variant={mapScope === "trip" ? "secondary" : "outline"}
+                        aria-pressed={mapScope === "trip"}
+                        onClick={() => setMapScope("trip")}
+                      >
+                        All stops
+                      </Button>
+                      <Button
+                        variant={mapScope === "day" ? "secondary" : "outline"}
+                        aria-pressed={mapScope === "day"}
+                        onClick={() => setMapScope("day")}
+                      >
+                        Day {activeDay + 1}
+                      </Button>
+                    </div>
+                    <label className="trip-map-picker">
+                      <span className="sr-only">Find a mapped stop</span>
+                      <select
+                        value={
+                          mapPlaces.some((place) => place.id === activePlaceId)
+                            ? activePlaceId
+                            : ""
+                        }
+                        disabled={!mapPlaces.length}
+                        onChange={(event) =>
+                          selectMapPlace(event.target.value || null)
+                        }
+                      >
+                        <option value="">Find a mapped stop</option>
+                        {mapPlaces.map((place) => (
+                          <option key={place.id} value={place.id}>
+                            {place.name}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  </div>
+                  <div className="trip-map-frame">
+                    <Suspense
+                      fallback={
+                        <div className="trip-map-loading">Loading map…</div>
+                      }
+                    >
+                      <LazyTripMap
+                        places={mapPlaces}
+                        activeId={activePlaceId}
+                        onSelect={selectMapPlace}
+                        dayByPlace={dayByPlace}
+                        layers={mapLayers}
+                        focusKey={focusKey}
+                      />
+                    </Suspense>
+                  </div>
+                </>
+              ) : null}
+              {unmapped ? (
+                <p className="trip-map-note" role="status">
+                  {unmapped.name ? (
+                    <>
+                      {unmapped.name} has no exact location.{" "}
+                      <a
+                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${unmapped.name} ${trip.destination?.city ?? ""}`)}`}
+                        rel="noreferrer"
+                        target="_blank"
+                      >
+                        Search it on Google Maps
+                      </a>
+                    </>
+                  ) : (
+                    "That step is not a single place on the map."
+                  )}
+                </p>
+              ) : null}
+            </div>
             <h2 className="trip-places-title">Places in your plan</h2>
             {streamRunId && (
               <div className="trip-chat-message is-assistant">
@@ -680,11 +800,9 @@ function TripWorkspaceContent({ tripId }) {
                         className="trip-place-select"
                         onClick={() => {
                           setMapScope("trip");
-                          setActivePlaceId(place.id);
                           if (dayByPlace[place.id])
                             setActiveDay(dayByPlace[place.id] - 1);
-                          setMapOpen(true);
-                          setView("map");
+                          showOnMap(place.id);
                         }}
                       >
                         {place.image ? (
@@ -727,88 +845,6 @@ function TripWorkspaceContent({ tripId }) {
           className={`trip-plan-panel ${view === "places" ? "is-mobile-hidden" : ""}`}
           aria-label="Map and itinerary"
         >
-          <div className="trip-map-toolbar">
-            <Button
-              variant="outline"
-              aria-expanded={mapOpen}
-              onClick={() => setMapOpen(!mapOpen)}
-            >
-              <MapPin size={16} /> {mapOpen ? "Hide map" : "Show map"}
-            </Button>
-            {mapOpen ? (
-              <Button
-                variant="outline"
-                onClick={() =>
-                  setMapLayers(mapLayers === "dark" ? "satellite" : "dark")
-                }
-              >
-                <Layers size={15} />{" "}
-                {mapLayers === "dark" ? "Satellite view" : "Dark map"}
-              </Button>
-            ) : null}
-          </div>
-          {mapOpen ? (
-            <>
-              <div className="trip-map-controls">
-                <div
-                  className="trip-map-scope"
-                  role="group"
-                  aria-label="Map stop filter"
-                >
-                  <Button
-                    variant={mapScope === "trip" ? "secondary" : "outline"}
-                    aria-pressed={mapScope === "trip"}
-                    onClick={() => setMapScope("trip")}
-                  >
-                    All stops
-                  </Button>
-                  <Button
-                    variant={mapScope === "day" ? "secondary" : "outline"}
-                    aria-pressed={mapScope === "day"}
-                    onClick={() => setMapScope("day")}
-                  >
-                    Day {activeDay + 1}
-                  </Button>
-                </div>
-                <label className="trip-map-picker">
-                  <span className="sr-only">Find a mapped stop</span>
-                  <select
-                    value={
-                      mapPlaces.some((place) => place.id === activePlaceId)
-                        ? activePlaceId
-                        : ""
-                    }
-                    disabled={!mapPlaces.length}
-                    onChange={(event) =>
-                      selectMapPlace(event.target.value || null)
-                    }
-                  >
-                    <option value="">Find a mapped stop</option>
-                    {mapPlaces.map((place) => (
-                      <option key={place.id} value={place.id}>
-                        {place.name}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-              </div>
-              <div className="trip-map-frame">
-                <Suspense
-                  fallback={
-                    <div className="trip-map-loading">Loading map…</div>
-                  }
-                >
-                  <LazyTripMap
-                    places={mapPlaces}
-                    activeId={activePlaceId}
-                    onSelect={selectMapPlace}
-                    dayByPlace={dayByPlace}
-                    layers={mapLayers}
-                  />
-                </Suspense>
-              </div>
-            </>
-          ) : null}
           <div className="trip-itinerary-header">
             <div>
               <h2>Itinerary</h2>
@@ -956,7 +992,15 @@ function TripWorkspaceContent({ tripId }) {
                       place={place}
                       transport={transport}
                       active={place?.id === activePlaceId}
-                      onSelect={setActivePlaceId}
+                      onSelect={() => {
+                        if (place && dayByPlace[place.id]) showOnMap(place.id);
+                        else {
+                          const stay = entities?.stays?.find((entry) =>
+                            item.entityIds?.includes(entry.id),
+                          );
+                          setUnmapped({ name: place?.name ?? stay?.name });
+                        }
+                      }}
                       currencyCode={itinerary?.currency ?? trip.currency}
                     />
                   );

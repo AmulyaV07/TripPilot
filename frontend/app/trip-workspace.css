@@ -735,3 +735,27 @@
 .trip-map-canvas .leaflet-popup-content a {
   display: block;
 }
+
+/* The map stays in view beside the itinerary on wide screens. */
+@media (min-width: 1001px) {
+  .trip-workspace-grid {
+    overflow: clip;
+  }
+  .trip-chat-scroll {
+    position: sticky;
+    top: 0;
+    flex: none;
+    max-height: calc(100vh - 90px);
+  }
+  .trip-map-panel .trip-map-frame {
+    height: clamp(280px, 52vh, 560px);
+  }
+}
+.trip-map-panel {
+  flex: none;
+}
+.trip-map-note {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-body-4-size);
+  color: var(--muted);
+}

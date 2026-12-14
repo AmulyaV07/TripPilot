@@ -10,6 +10,11 @@ const esriTiles = (service) =>
     ? `https://ibasemaps-api.arcgis.com/arcgis/rest/services/${service}/MapServer/tile/{z}/{y}/{x}?token=${encodeURIComponent(apiKey)}`
     : `https://services.arcgisonline.com/ArcGIS/rest/services/${service}/MapServer/tile/{z}/{y}/{x}`;
 const BASEMAPS = {
+  street: {
+    services: ["World_Street_Map"],
+    attribution: "Powered by Esri · Esri, HERE, Garmin and data contributors",
+    maxNativeZoom: 18,
+  },
   dark: {
     services: [
       "Canvas/World_Dark_Gray_Base",
@@ -88,13 +93,19 @@ export default function TripMap(props) {
   return <MapCanvas {...props} stops={stops} />;
 }
 
-function MapCanvas({ stops, activeId, onSelect, dayByPlace, layers }) {
+function MapCanvas({
+  stops,
+  activeId,
+  onSelect,
+  dayByPlace,
+  layers,
+  focusKey,
+}) {
   const container = useRef(null);
   const map = useRef(null);
   const markers = useRef(new Map());
   const [tilesUnavailable, setTilesUnavailable] = useState(false);
   const selected = stops.find((place) => place.id === activeId);
-  const satellite = layers === "satellite";
 
   useEffect(() => {
     const instance = L.map(container.current, {
@@ -102,9 +113,15 @@ function MapCanvas({ stops, activeId, onSelect, dayByPlace, layers }) {
       maxZoom: 19,
     });
     map.current = instance;
-    const observer = new ResizeObserver(() =>
-      instance.invalidateSize({ pan: false }),
-    );
+    let hidden = !container.current.offsetWidth;
+    const observer = new ResizeObserver(() => {
+      instance.invalidateSize({ pan: false });
+      // A map first drawn in a hidden tab has to be refitted when shown.
+      if (hidden && container.current?.offsetWidth) {
+        hidden = false;
+        instance.fire("shown");
+      }
+    });
     observer.observe(container.current);
     return () => {
       observer.disconnect();
@@ -114,7 +131,7 @@ function MapCanvas({ stops, activeId, onSelect, dayByPlace, layers }) {
   }, []);
 
   useEffect(() => {
-    const basemap = BASEMAPS[satellite ? "satellite" : "dark"];
+    const basemap = BASEMAPS[layers] ?? BASEMAPS.dark;
     const tiles = basemap.services.map((service) => {
       const layer = L.tileLayer(esriTiles(service), {
         attribution: basemap.attribution,
@@ -130,7 +147,7 @@ function MapCanvas({ stops, activeId, onSelect, dayByPlace, layers }) {
     return () => {
       tiles.forEach((layer) => layer.remove());
     };
-  }, [satellite]);
+  }, [layers]);
 
   useEffect(() => {
     const registry = markers.current;
@@ -146,10 +163,14 @@ function MapCanvas({ stops, activeId, onSelect, dayByPlace, layers }) {
       registry.set(place.id, { marker, number, name: place.name });
     }
     fitStops(map.current, stops);
+    const instance = map.current;
+    const refit = () => fitStops(instance, stops);
+    instance.on("shown", refit);
     registry.forEach(({ marker, name }) =>
       marker.getElement()?.setAttribute("aria-label", name),
     );
     return () => {
+      instance.off("shown", refit);
       registry.forEach(({ marker }) => {
         marker.off().remove();
       });
@@ -166,13 +187,12 @@ function MapCanvas({ stops, activeId, onSelect, dayByPlace, layers }) {
     if (selected) {
       instance.setView(
         [selected.lat, selected.lng],
-        Math.max(instance.getZoom(), 14),
-        {
-          animate: false,
-        },
+        Math.max(instance.getZoom() ?? 0, 15),
+        { animate: false },
       );
+      markers.current.get(selected.id)?.marker.openPopup();
     }
-  }, [activeId, selected, stops, dayByPlace, onSelect]);
+  }, [activeId, selected, stops, dayByPlace, onSelect, focusKey]);
 
   return (
     <div className="trip-map-canvas">

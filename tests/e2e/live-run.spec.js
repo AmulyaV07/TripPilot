@@ -81,11 +81,8 @@ test("plans a trip in the workspace and reopens the saved itinerary", async ({
     workspace.getByRole("region", { name: "Getting there" }),
   ).toBeVisible();
   await expect(
-    workspace.getByRole("button", { name: "Show map" }),
+    workspace.getByRole("region", { name: "Trip map" }),
   ).toBeVisible();
-  await expect(workspace.getByRole("region", { name: "Trip map" })).toHaveCount(
-    0,
-  );
   expect(
     requests.filter(
       (path) => path === `/api/trips/${tripPath.split("/").at(-1)}/stages`,
@@ -212,7 +209,8 @@ test("Jaipur transport options fit their cards on desktop, tablet and mobile", a
       ),
     }),
   );
-  await page.getByRole("button", { name: "Show map" }).click();
+  // On phones the map lives in the Places tab, so check it at desktop width.
+  await page.setViewportSize({ width: 1440, height: 950 });
   const map = page.getByRole("region", { name: "Trip map" });
   await expect(map).toBeVisible();
   const stopPicker = page.getByRole("combobox", { name: "Find a mapped stop" });

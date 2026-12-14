@@ -163,7 +163,9 @@ export function entitiesFromStages(stages = []) {
       sourceUrl: place.sourceUrl,
     });
   }
-  const stay = first(stays);
+  // Pin the stay the plan actually booked, not just the first one listed.
+  const stayId = data.budget?.breakdown?.selected?.stayId;
+  const stay = stays.find((entry) => entry.id === stayId) ?? first(stays);
   // A hotel without its own coordinates is listed but never pinned on the map.
   if (stay && !stay.approximate && Number.isFinite(Number(stay.lat))) {
     places.push({
